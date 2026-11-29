@@ -1,12 +1,12 @@
 [
   {
-    "adjustments": null,
-    "availability_date": "12/03/26",
+    "adjustments": 699,
+    "availability_date": "12/02/26",
     "base_price": 39095,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
     "dealer_name": "Toyota of Bellevue",
-    "dealer_url": "https://www.toyotaofbellevue.com/searchnew.aspx?year=2026&make=toyota&model=rav4&st=Price+asc&pn=12",
+    "dealer_url": "https://www.toyotaofbellevue.com/searchnew.aspx?year=2026&make=toyota&model=rav4&st=Price+asc&pn=12&pt=2",
     "detail_url": "https://www.toyotaofbellevue.com/new-Bellevue-2026-Toyota-RAV4-XLE+Premium-2T36CRAV0TC055212",
     "drivetrain": "AWD",
     "exterior_color": "Storm Cloud",
@@ -26,14 +26,14 @@
     "status": "In Transit",
     "stock_number": "TC055212",
     "total_packages_price": 714,
-    "total_price": 39809,
+    "total_price": 40508,
     "trim": "XLE Premium",
     "vin": "2T36CRAV0TC055212",
     "year": "2026"
   },
   {
     "adjustments": null,
-    "availability_date": "12/16/26",
+    "availability_date": "12/15/26",
     "base_price": 39095,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -62,38 +62,6 @@
     "trim": "XLE Premium",
     "vin": "2T36CRAV0TC057154",
     "year": 2026
-  },
-  {
-    "adjustments": 200,
-    "availability_date": "12/18/26",
-    "base_price": 34895,
-    "dealer_accessories": null,
-    "dealer_accessories_price": null,
-    "dealer_name": "Burien Toyota",
-    "dealer_url": "https://www.burientoyota.com/new-vehicles/?model=RAV4&yr=2026",
-    "detail_url": "https://www.burientoyota.com/vehicle/New/2026/Toyota/RAV4/2T36CRAV0TC057722/",
-    "drivetrain": "AWD",
-    "exterior_color": "Midnight Black Metallic",
-    "interior_color": "Black fabric",
-    "model_code": "4435",
-    "msrp": 35394,
-    "packages": [
-      {
-        "name": "All-Weather Liner Package",
-        "price": 339
-      },
-      {
-        "name": "Mudguards",
-        "price": 160
-      }
-    ],
-    "status": "Sale Pending - In Transit",
-    "stock_number": "51803",
-    "total_packages_price": 499,
-    "total_price": 35594,
-    "trim": "LE",
-    "vin": "2T36CRAV0TC057722",
-    "year": "2026"
   },
   {
     "adjustments": null,
@@ -147,7 +115,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "11/27/26 - 12/02/26",
+    "availability_date": "11/29/26 - 12/01/26",
     "base_price": 42895,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -303,7 +271,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/18/26",
+    "availability_date": "12/19/26",
     "base_price": 44895,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -339,12 +307,76 @@
   },
   {
     "adjustments": 200,
+    "availability_date": "12/25/26",
+    "base_price": 37695,
+    "dealer_accessories": null,
+    "dealer_accessories_price": null,
+    "dealer_name": "Burien Toyota",
+    "dealer_url": "https://www.burientoyota.com/new-vehicles/?model=RAV4&yr=2026",
+    "detail_url": "https://www.burientoyota.com/vehicle/New/2026/Toyota/RAV4/2T36CRAV0TW146964/",
+    "drivetrain": "AWD",
+    "exterior_color": "Midnight Black Metallic",
+    "interior_color": "Black/Blue fabric",
+    "model_code": "4524",
+    "msrp": 41164,
+    "packages": [
+      {
+        "name": "All-Weather Liner Package",
+        "price": 339
+      },
+      {
+        "name": "Convenience Package",
+        "price": 400
+      },
+      {
+        "name": "Door Edge Guards",
+        "price": 165
+      },
+      {
+        "name": "Illuminated Front Badge",
+        "price": 330
+      },
+      {
+        "name": "Low Profile Cross Bars",
+        "price": 320
+      },
+      {
+        "name": "Moonroof Package",
+        "price": 850
+      },
+      {
+        "name": "Mudguards",
+        "price": 160
+      },
+      {
+        "name": "Rear Cargo Lamps",
+        "price": 425
+      },
+      {
+        "name": "Toyota Multimedia Screen Protector",
+        "price": 105
+      },
+      {
+        "name": "Weather Package",
+        "price": 375
+      }
+    ],
+    "status": "In Transit",
+    "stock_number": "51814",
+    "total_packages_price": 3469,
+    "total_price": 41364,
+    "trim": "SE",
+    "vin": "2T36CRAV0TW146964",
+    "year": "2026"
+  },
+  {
+    "adjustments": 200,
     "availability_date": "12/31/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
     "dealer_name": "Swickard Toyota",
-    "dealer_url": "https://www.swickardtoyota.com/searchnew.aspx?yearrange=2026-2026&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=2",
+    "dealer_url": "https://www.swickardtoyota.com/searchnew.aspx?yearrange=2026-2026&ModelAndTrim=RAV4&st=Price+asc&pn=12",
     "detail_url": "https://www.swickardtoyota.com/new-Edmonds-2026-Toyota-RAV4+SE-+-2T36CRAV0TW147225",
     "drivetrain": null,
     "exterior_color": "Blueprint",
@@ -380,46 +412,6 @@
     "trim": "SE",
     "vin": "2T36CRAV0TW147225",
     "year": "2026"
-  },
-  {
-    "adjustments": null,
-    "availability_date": "1/2/2027",
-    "base_price": 37695,
-    "dealer_accessories": null,
-    "dealer_accessories_price": null,
-    "dealer_name": "Toyota of Puyallup",
-    "dealer_url": "https://www.toyotaofpuyallup.com/inventory/new/toyota/rav4?paymenttype=cash&years=2026&sorttype=priceltoh&instock=true&intransit=true&inproduction=true&page=2",
-    "detail_url": "https://www.toyotaofpuyallup.com/viewdetails/new/2t36crav0tw47e289/2026-toyota-rav4-sport-utility?type=cash",
-    "drivetrain": "AWD",
-    "exterior_color": "Midnight Black Metallic",
-    "interior_color": "Black/Blue fabric",
-    "model_code": "4524",
-    "msrp": 39519,
-    "packages": [
-      {
-        "name": "All Weather Floor Liners",
-        "price": 199
-      },
-      {
-        "name": "Convenience Package",
-        "price": 400
-      },
-      {
-        "name": "Moonroof Package",
-        "price": 850
-      },
-      {
-        "name": "Weather Package",
-        "price": 375
-      }
-    ],
-    "status": "In Production",
-    "stock_number": "TW47E289",
-    "total_packages_price": 1824,
-    "total_price": 39519,
-    "trim": "SE",
-    "vin": "2T36CRAV0TW47E289",
-    "year": 2026
   },
   {
     "adjustments": null,
@@ -478,7 +470,7 @@
     "dealer_accessories": null,
     "dealer_accessories_price": null,
     "dealer_name": "Toyota of Lake City",
-    "dealer_url": "https://www.toyotaoflakecity.com/searchnew.aspx?yearrange=2026-2026&Make=Toyota&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=5",
+    "dealer_url": "https://www.toyotaoflakecity.com/searchnew.aspx?yearrange=2026-2026&Make=Toyota&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=4",
     "detail_url": "https://www.toyotaoflakecity.com/new-Seattle-2026-Toyota-RAV4-XSE-2T36CRAV0TW48J948",
     "drivetrain": "AWD",
     "exterior_color": "Midnight Black Metallic",
@@ -565,30 +557,8 @@
     "year": "2026"
   },
   {
-    "adjustments": null,
-    "availability_date": null,
-    "base_price": 43564,
-    "dealer_accessories_price": null,
-    "dealer_name": "Toyota of Seattle",
-    "dealer_url": "https://www.toyotaofseattle.com/inventory/new/toyota/rav4?paymenttype=cash&years=2026&sorttype=priceltoh&instock=true&intransit=true&inproduction=true&page=4",
-    "detail_url": "https://www.toyotaofseattle.com/viewdetails/new/2t36crav1tw135553/2026-toyota-rav4-sport-utility?type=lease",
-    "drivetrain": "AWD",
-    "exterior_color": "Ice Cap",
-    "interior_color": "Mineral",
-    "model_code": "4437",
-    "msrp": 43564,
-    "packages": null,
-    "status": "In Stock",
-    "stock_number": "266403",
-    "total_packages_price": null,
-    "total_price": 43564,
-    "trim": "Woodland",
-    "vin": "2T36CRAV1TW135553",
-    "year": 2026
-  },
-  {
     "adjustments": 200,
-    "availability_date": "12/03/26",
+    "availability_date": "12/02/26",
     "base_price": 44895,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -624,7 +594,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "11/27/26 - 12/02/26",
+    "availability_date": "11/29/26 - 12/01/26",
     "base_price": 39095,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -668,7 +638,47 @@
   },
   {
     "adjustments": null,
-    "availability_date": "11/27/26 - 12/02/26",
+    "availability_date": "12/2/2026",
+    "base_price": 37695,
+    "dealer_accessories": null,
+    "dealer_accessories_price": null,
+    "dealer_name": "Toyota of Puyallup",
+    "dealer_url": "https://www.toyotaofpuyallup.com/inventory/new/toyota/rav4?paymenttype=cash&years=2026&sorttype=priceltoh",
+    "detail_url": "https://www.toyotaofpuyallup.com/viewdetails/new/2t36crav1tw137917/2026-toyota-rav4-sport-utility?type=cash",
+    "drivetrain": "AWD",
+    "exterior_color": "Midnight Black Metallic",
+    "interior_color": "Black/Blue fabric",
+    "model_code": "4524",
+    "msrp": 39519,
+    "packages": [
+      {
+        "name": "All Weather Floor Liners",
+        "price": 199
+      },
+      {
+        "name": "Convenience Package",
+        "price": 400
+      },
+      {
+        "name": "Moonroof Package",
+        "price": 850
+      },
+      {
+        "name": "Weather Package",
+        "price": 375
+      }
+    ],
+    "status": "In Transit",
+    "stock_number": "T12501",
+    "total_packages_price": 1824,
+    "total_price": 39519,
+    "trim": "SE",
+    "vin": "2T36CRAV1TW137917",
+    "year": 2026
+  },
+  {
+    "adjustments": null,
+    "availability_date": "11/29/26 - 12/01/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -723,6 +733,74 @@
     "year": 2026
   },
   {
+    "adjustments": 200,
+    "availability_date": "12/15/26",
+    "base_price": 37695,
+    "dealer_accessories": null,
+    "dealer_accessories_price": null,
+    "dealer_name": "Burien Toyota",
+    "dealer_url": "https://www.burientoyota.com/new-vehicles/?model=RAV4&yr=2026",
+    "detail_url": "https://www.burientoyota.com/vehicle/New/2026/Toyota/RAV4/2T36CRAV1TW139098/",
+    "drivetrain": "AWD",
+    "exterior_color": "Meteor Shower",
+    "interior_color": "Black/Blue fabric",
+    "model_code": "4524",
+    "msrp": 41403,
+    "packages": [
+      {
+        "name": "All-Weather Liner Package",
+        "price": 339
+      },
+      {
+        "name": "Convenience Package",
+        "price": 400
+      },
+      {
+        "name": "Door Edge Guards",
+        "price": 165
+      },
+      {
+        "name": "Low Profile Cross Bars",
+        "price": 320
+      },
+      {
+        "name": "Moonroof Package",
+        "price": 850
+      },
+      {
+        "name": "Mudguards",
+        "price": 160
+      },
+      {
+        "name": "Paint Protection Film: Hood, Fenders, Mirror Backs & Door Cups",
+        "price": 439
+      },
+      {
+        "name": "Rear Bumper Protector",
+        "price": 130
+      },
+      {
+        "name": "Rear Cargo Lamps",
+        "price": 425
+      },
+      {
+        "name": "Toyota Multimedia Screen Protector",
+        "price": 105
+      },
+      {
+        "name": "Weather Package",
+        "price": 375
+      }
+    ],
+    "status": "Sale Pending - In Transit",
+    "stock_number": "51731",
+    "total_packages_price": 3708,
+    "total_price": 41603,
+    "trim": "SE",
+    "vin": "2T36CRAV1TW139098",
+    "year": "2026"
+  },
+  {
     "adjustments": null,
     "availability_date": "12/05/26-12/17/26",
     "base_price": 46909,
@@ -768,7 +846,47 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/18/26",
+    "availability_date": "12/24/26",
+    "base_price": 37695,
+    "dealer_accessories": null,
+    "dealer_accessories_price": null,
+    "dealer_name": "Toyota of Puyallup",
+    "dealer_url": "https://www.toyotaofpuyallup.com/inventory/new/toyota/rav4?paymenttype=cash&years=2026&sorttype=priceltoh&instock=true&intransit=true&inproduction=true&page=2",
+    "detail_url": "https://www.toyotaofpuyallup.com/viewdetails/new/2t36crav1tw141577/2026-toyota-rav4-sport-utility?type=cash",
+    "drivetrain": "AWD",
+    "exterior_color": "Ice Cap",
+    "interior_color": "Black/Blue fabric",
+    "model_code": "4524",
+    "msrp": 39659,
+    "packages": [
+      {
+        "name": "All-Weather Liner Package",
+        "price": 339
+      },
+      {
+        "name": "Convenience Package",
+        "price": 400
+      },
+      {
+        "name": "Moonroof Package",
+        "price": 850
+      },
+      {
+        "name": "Weather Package",
+        "price": 375
+      }
+    ],
+    "status": "In Transit",
+    "stock_number": "T12644",
+    "total_packages_price": 1964,
+    "total_price": 39659,
+    "trim": "SE",
+    "vin": "2T36CRAV1TW141577",
+    "year": 2026
+  },
+  {
+    "adjustments": null,
+    "availability_date": "12/19/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -860,7 +978,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/07/26 - 12/21/26",
+    "availability_date": "12/10/26 - 12/22/26",
     "base_price": 41495,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -900,7 +1018,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/07/26 - 12/21/26",
+    "availability_date": "12/11/26 - 12/23/26",
     "base_price": 41495,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -1285,7 +1403,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/04/26",
+    "availability_date": "12/03/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -1325,7 +1443,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "11/27/26 - 12/02/26",
+    "availability_date": "11/29/26 - 12/01/26",
     "base_price": 44895,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -1364,13 +1482,13 @@
     "year": 2026
   },
   {
-    "adjustments": null,
+    "adjustments": 699,
     "availability_date": "12/14/26",
     "base_price": 41495,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
     "dealer_name": "Toyota of Bellevue",
-    "dealer_url": "https://www.toyotaofbellevue.com/searchnew.aspx?year=2026&make=toyota&model=rav4&st=Price+asc&pn=12&pt=2",
+    "dealer_url": "https://www.toyotaofbellevue.com/searchnew.aspx?year=2026&make=toyota&model=rav4&st=Price+asc&pn=12&pt=3",
     "detail_url": "https://www.toyotaofbellevue.com/new-Bellevue-2026-Toyota-RAV4-Woodland-2T36CRAV2TW140843",
     "drivetrain": "AWD",
     "exterior_color": "Urban Rock",
@@ -1386,13 +1504,13 @@
     "status": "In Transit",
     "stock_number": "TW140843",
     "total_packages_price": 850,
-    "total_price": 42345,
+    "total_price": 43044,
     "trim": "Woodland",
     "vin": "2T36CRAV2TW140843",
     "year": "2026"
   },
   {
-    "adjustments": null,
+    "adjustments": 699,
     "availability_date": "12/14/26",
     "base_price": 41495,
     "dealer_accessories": null,
@@ -1430,7 +1548,7 @@
     "status": "In Transit",
     "stock_number": "TW141765",
     "total_packages_price": 1555,
-    "total_price": 43050,
+    "total_price": 43749,
     "trim": "Woodland",
     "vin": "2T36CRAV2TW141765",
     "year": "2026"
@@ -1442,7 +1560,7 @@
     "dealer_accessories": null,
     "dealer_accessories_price": null,
     "dealer_name": "Toyota of Bellevue",
-    "dealer_url": "https://www.toyotaofbellevue.com/searchnew.aspx?year=2026&make=toyota&model=rav4&st=Price+asc&pn=12&pt=2",
+    "dealer_url": "https://www.toyotaofbellevue.com/searchnew.aspx?year=2026&make=toyota&model=rav4&st=Price+asc&pn=12",
     "detail_url": "https://www.toyotaofbellevue.com/new-Bellevue-2026-Toyota-RAV4-SE-2T36CRAV2TW144844",
     "drivetrain": "AWD",
     "exterior_color": "Storm Cloud",
@@ -1533,7 +1651,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/07/26 - 12/21/26",
+    "availability_date": "12/11/26 - 12/23/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -1585,7 +1703,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/22/26",
+    "availability_date": "12/23/26",
     "base_price": 41495,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -1656,50 +1774,6 @@
     "year": 2026
   },
   {
-    "adjustments": 200,
-    "availability_date": "12/20/26",
-    "base_price": 39095,
-    "dealer_accessories": null,
-    "dealer_accessories_price": null,
-    "dealer_name": "Burien Toyota",
-    "dealer_url": "https://www.burientoyota.com/new-vehicles/?model=RAV4&yr=2026",
-    "detail_url": "https://www.burientoyota.com/vehicle/New/2026/Toyota/RAV4/2T36CRAV3TC059044/",
-    "drivetrain": "AWD",
-    "exterior_color": "Storm Cloud",
-    "interior_color": "Black SofTex trim",
-    "model_code": "4444",
-    "msrp": 40139,
-    "packages": [
-      {
-        "name": "All-Weather Liner Package",
-        "price": 339
-      },
-      {
-        "name": "Cargo Net",
-        "price": 65
-      },
-      {
-        "name": "Mudguards",
-        "price": 160
-      },
-      {
-        "name": "Toyota Multimedia Screen Protector",
-        "price": 105
-      },
-      {
-        "name": "Weather Package",
-        "price": 375
-      }
-    ],
-    "status": "Sale Pending - In Transit",
-    "stock_number": "51819",
-    "total_packages_price": 1044,
-    "total_price": 40339,
-    "trim": "XLE Premium",
-    "vin": "2T36CRAV3TC059044",
-    "year": "2026"
-  },
-  {
     "adjustments": null,
     "availability_date": null,
     "base_price": 41495,
@@ -1729,7 +1803,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "11/26/26 - 11/27/26",
+    "availability_date": "11/27/26 - 11/27/26",
     "base_price": 42895,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -1828,7 +1902,7 @@
     "year": "2026"
   },
   {
-    "adjustments": null,
+    "adjustments": 699,
     "availability_date": "12/14/26",
     "base_price": 41495,
     "dealer_accessories": null,
@@ -1858,14 +1932,14 @@
     "status": "In Transit",
     "stock_number": "TW140270",
     "total_packages_price": 1435,
-    "total_price": 42930,
+    "total_price": 43629,
     "trim": "Woodland",
     "vin": "2T36CRAV3TW140270",
     "year": "2026"
   },
   {
     "adjustments": null,
-    "availability_date": "12/18/26",
+    "availability_date": "12/19/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -1966,7 +2040,7 @@
     "dealer_accessories": null,
     "dealer_accessories_price": null,
     "dealer_name": "Toyota of Puyallup",
-    "dealer_url": "https://www.toyotaofpuyallup.com/inventory/new/toyota/rav4?paymenttype=cash&years=2026&sorttype=priceltoh&instock=true&intransit=true&inproduction=true&page=2",
+    "dealer_url": "https://www.toyotaofpuyallup.com/inventory/new/toyota/rav4?paymenttype=cash&years=2026&sorttype=priceltoh",
     "detail_url": "https://www.toyotaofpuyallup.com/viewdetails/new/2t36crav3tw146263/2026-toyota-rav4-sport-utility?type=cash",
     "drivetrain": "AWD",
     "exterior_color": "Ice Cap",
@@ -2001,7 +2075,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/08/26",
+    "availability_date": "12/05/26",
     "base_price": 34895,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -2106,7 +2180,7 @@
     "dealer_accessories": null,
     "dealer_accessories_price": null,
     "dealer_name": "Swickard Toyota",
-    "dealer_url": "https://www.swickardtoyota.com/searchnew.aspx?yearrange=2026-2026&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=4",
+    "dealer_url": "https://www.swickardtoyota.com/searchnew.aspx?yearrange=2026-2026&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=3",
     "detail_url": "https://www.swickardtoyota.com/new-Edmonds-2026-Toyota-RAV4+Limited-+-2T36CRAV4TW135577",
     "drivetrain": null,
     "exterior_color": "Midnight Black Metallic",
@@ -2273,7 +2347,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/19/26",
+    "availability_date": "12/18/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -2313,7 +2387,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/10/26 - 12/18/26",
+    "availability_date": "12/09/26 - 12/17/26",
     "base_price": 41495,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -2365,12 +2439,12 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/10/26 - 12/19/26",
+    "availability_date": "12/09/26 - 12/17/26",
     "base_price": 44895,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
     "dealer_name": "Toyota of Seattle",
-    "dealer_url": "https://www.toyotaofseattle.com/inventory/new/toyota/rav4?paymenttype=cash&years=2026&sorttype=priceltoh&instock=true&intransit=true&inproduction=true&page=5",
+    "dealer_url": "https://www.toyotaofseattle.com/inventory/new/toyota/rav4?paymenttype=cash&years=2026&sorttype=priceltoh&instock=true&intransit=true&inproduction=true&page=4",
     "detail_url": "https://www.toyotaofseattle.com/viewdetails/new/2t36crav4tw144652/2026-toyota-rav4-sport-utility?type=lease",
     "drivetrain": "AWD",
     "exterior_color": "Wind Chill Pearl",
@@ -2446,6 +2520,78 @@
     "trim": "Woodland",
     "vin": "2T36CRAV4TW145963",
     "year": 2026
+  },
+  {
+    "adjustments": 200,
+    "availability_date": "12/25/26",
+    "base_price": 44895,
+    "dealer_accessories": null,
+    "dealer_accessories_price": null,
+    "dealer_name": "Burien Toyota",
+    "dealer_url": "https://www.burientoyota.com/new-vehicles/?model=RAV4&yr=2026",
+    "detail_url": "https://www.burientoyota.com/vehicle/New/2026/Toyota/RAV4/2T36CRAV4TW146546/",
+    "drivetrain": "AWD",
+    "exterior_color": "Meteor Shower",
+    "interior_color": "Harvest Beige SofTex trim",
+    "model_code": "4534",
+    "msrp": 45994,
+    "packages": [
+      {
+        "name": "10-In. Color Head-Up Display (HUD)",
+        "price": 600
+      },
+      {
+        "name": "All-Weather Liner Package",
+        "price": 339
+      },
+      {
+        "name": "Mudguards",
+        "price": 160
+      }
+    ],
+    "status": "Sale Pending - In Transit",
+    "stock_number": "51818",
+    "total_packages_price": 1099,
+    "total_price": 46194,
+    "trim": "Limited",
+    "vin": "2T36CRAV4TW146546",
+    "year": "2026"
+  },
+  {
+    "adjustments": 200,
+    "availability_date": "12/25/26",
+    "base_price": 44895,
+    "dealer_accessories": null,
+    "dealer_accessories_price": null,
+    "dealer_name": "Burien Toyota",
+    "dealer_url": "https://www.burientoyota.com/new-vehicles/?model=RAV4&yr=2026",
+    "detail_url": "https://www.burientoyota.com/vehicle/New/2026/Toyota/RAV4/2T36CRAV4TW146997/",
+    "drivetrain": "AWD",
+    "exterior_color": "Wind Chill Pearl",
+    "interior_color": "Black SofTex trim",
+    "model_code": "4534",
+    "msrp": 46309,
+    "packages": [
+      {
+        "name": "10-In. Color Head-Up Display (HUD)",
+        "price": 600
+      },
+      {
+        "name": "All-Weather Liner Package",
+        "price": 339
+      },
+      {
+        "name": "Premium Paint",
+        "price": 475
+      }
+    ],
+    "status": "In Transit",
+    "stock_number": "51817",
+    "total_packages_price": 1414,
+    "total_price": 46509,
+    "trim": "Limited",
+    "vin": "2T36CRAV4TW146997",
+    "year": "2026"
   },
   {
     "adjustments": null,
@@ -2546,6 +2692,28 @@
     "year": "2026"
   },
   {
+    "adjustments": null,
+    "availability_date": "12/14/26-01/10/27",
+    "base_price": 38409,
+    "dealer_accessories_price": null,
+    "dealer_name": "Marysville Toyota",
+    "dealer_url": "https://www.marysvilletoyota.com/new-vehicles/rav4/?_dFR%5Bmake%5D%5B0%5D=Toyota&_dFR%5Bmodel_slug%5D%5B0%5D=RAV4&_dFR%5Bmodel_slug%5D%5B1%5D=RAV4%2520Hybrid&_dFR%5Btype%5D%5B0%5D=New&_dFR%5Byear%5D%5B0%5D=2026",
+    "detail_url": "https://www.marysvilletoyota.com/inventory/new-2026-toyota-rav4-se-awd-hybrid-awd-2t36crav4tw48e775/",
+    "drivetrain": "AWD",
+    "exterior_color": "Ice Cap",
+    "interior_color": "Black/Blue fabric",
+    "model_code": "4524",
+    "msrp": 38409,
+    "packages": null,
+    "status": "In Production",
+    "stock_number": null,
+    "total_packages_price": null,
+    "total_price": 38409,
+    "trim": "SE",
+    "vin": "2T36CRAV4TW48E775",
+    "year": "2026"
+  },
+  {
     "adjustments": 200,
     "availability_date": "01/14/27",
     "base_price": 37695,
@@ -2594,35 +2762,13 @@
     "year": "2026"
   },
   {
-    "adjustments": null,
-    "availability_date": "12/17/26-01/13/27",
-    "base_price": 45509,
-    "dealer_accessories_price": null,
-    "dealer_name": "Marysville Toyota",
-    "dealer_url": "https://www.marysvilletoyota.com/new-vehicles/rav4/?_dFR%5Bmake%5D%5B0%5D=Toyota&_dFR%5Bmodel_slug%5D%5B0%5D=RAV4&_dFR%5Bmodel_slug%5D%5B1%5D=RAV4%2520Hybrid&_dFR%5Btype%5D%5B0%5D=New&_dFR%5Byear%5D%5B0%5D=2026",
-    "detail_url": "https://www.marysvilletoyota.com/inventory/new-2026-toyota-rav4-xse-awd-hybrid-awd-2t36crav4tw48j953/",
-    "drivetrain": "AWD",
-    "exterior_color": "Midnight Black Metallic",
-    "interior_color": "Black/Blue SofTex/fabric mixed media trim",
-    "model_code": "4530",
-    "msrp": 45509,
-    "packages": null,
-    "status": "In Production",
-    "stock_number": null,
-    "total_packages_price": null,
-    "total_price": 45509,
-    "trim": "XSE",
-    "vin": "2T36CRAV4TW48J953",
-    "year": "2026"
-  },
-  {
-    "adjustments": null,
+    "adjustments": 699,
     "availability_date": "12/06/26",
     "base_price": 39095,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
     "dealer_name": "Toyota of Bellevue",
-    "dealer_url": "https://www.toyotaofbellevue.com/searchnew.aspx?year=2026&make=toyota&model=rav4&st=Price+asc&pn=12",
+    "dealer_url": "https://www.toyotaofbellevue.com/searchnew.aspx?year=2026&make=toyota&model=rav4&st=Price+asc&pn=12&pt=2",
     "detail_url": "https://www.toyotaofbellevue.com/new-Bellevue-2026-Toyota-RAV4-XLE+Premium-2T36CRAV5TC056226",
     "drivetrain": "AWD",
     "exterior_color": "Midnight Black Metallic",
@@ -2642,14 +2788,14 @@
     "status": "In Transit",
     "stock_number": "TC056226",
     "total_packages_price": 714,
-    "total_price": 39809,
+    "total_price": 40508,
     "trim": "XLE Premium",
     "vin": "2T36CRAV5TC056226",
     "year": "2026"
   },
   {
     "adjustments": null,
-    "availability_date": "12/16/26",
+    "availability_date": "12/15/26",
     "base_price": 39095,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -2693,7 +2839,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/03/26 - 12/15/26",
+    "availability_date": "12/04/26 - 12/14/26",
     "base_price": 39095,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -2832,7 +2978,7 @@
     "dealer_accessories": null,
     "dealer_accessories_price": null,
     "dealer_name": "Swickard Toyota",
-    "dealer_url": "https://www.swickardtoyota.com/searchnew.aspx?yearrange=2026-2026&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=4",
+    "dealer_url": "https://www.swickardtoyota.com/searchnew.aspx?yearrange=2026-2026&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=3",
     "detail_url": "https://www.swickardtoyota.com/new-Edmonds-2026-Toyota-RAV4+LE-+-2T36CRAV5TC48E933",
     "drivetrain": null,
     "exterior_color": "Storm Cloud",
@@ -2870,7 +3016,7 @@
     "year": "2026"
   },
   {
-    "adjustments": null,
+    "adjustments": 699,
     "availability_date": "11/28/26",
     "base_price": 41495,
     "dealer_accessories": null,
@@ -2896,14 +3042,14 @@
     "status": "In Transit",
     "stock_number": "TW136463",
     "total_packages_price": 915,
-    "total_price": 42410,
+    "total_price": 43109,
     "trim": "Woodland",
     "vin": "2T36CRAV5TW136463",
     "year": "2026"
   },
   {
     "adjustments": null,
-    "availability_date": "12/3/2026",
+    "availability_date": "12/2/2026",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -2943,7 +3089,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/07/26-12/18/26",
+    "availability_date": "12/07/26-12/19/26",
     "base_price": 40244,
     "dealer_accessories_price": null,
     "dealer_name": "Marysville Toyota",
@@ -2965,7 +3111,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/01/26 - 12/06/26",
+    "availability_date": "11/30/26 - 12/05/26",
     "base_price": 41495,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -3004,7 +3150,7 @@
     "year": 2026
   },
   {
-    "adjustments": null,
+    "adjustments": 699,
     "availability_date": "12/14/26",
     "base_price": 41495,
     "dealer_accessories": null,
@@ -3030,7 +3176,7 @@
     "status": "In Transit",
     "stock_number": "TW140478",
     "total_packages_price": 915,
-    "total_price": 42410,
+    "total_price": 43109,
     "trim": "Woodland",
     "vin": "2T36CRAV5TW140478",
     "year": "2026"
@@ -3080,8 +3226,48 @@
     "year": "2026"
   },
   {
+    "adjustments": 200,
+    "availability_date": "12/18/26",
+    "base_price": 37695,
+    "dealer_accessories": null,
+    "dealer_accessories_price": null,
+    "dealer_name": "Burien Toyota",
+    "dealer_url": "https://www.burientoyota.com/new-vehicles/?model=RAV4&yr=2026",
+    "detail_url": "https://www.burientoyota.com/vehicle/New/2026/Toyota/RAV4/2T36CRAV5TW143607/",
+    "drivetrain": "AWD",
+    "exterior_color": "Ice Cap",
+    "interior_color": "Black/Blue fabric",
+    "model_code": "4524",
+    "msrp": 39659,
+    "packages": [
+      {
+        "name": "All-Weather Liner Package",
+        "price": 339
+      },
+      {
+        "name": "Convenience Package",
+        "price": 400
+      },
+      {
+        "name": "Moonroof Package",
+        "price": 850
+      },
+      {
+        "name": "Weather Package",
+        "price": 375
+      }
+    ],
+    "status": "Sale Pending - In Transit",
+    "stock_number": "51790",
+    "total_packages_price": 1964,
+    "total_price": 39859,
+    "trim": "SE",
+    "vin": "2T36CRAV5TW143607",
+    "year": "2026"
+  },
+  {
     "adjustments": 400,
-    "availability_date": "12/20/26",
+    "availability_date": "12/21/26",
     "base_price": 41495,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -3399,7 +3585,7 @@
   },
   {
     "adjustments": 200,
-    "availability_date": "12/16/26",
+    "availability_date": "12/15/26",
     "base_price": 34895,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -3529,7 +3715,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "11/27/26 - 12/02/26",
+    "availability_date": "11/29/26 - 12/01/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -3593,7 +3779,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "11/27/26 - 12/02/26",
+    "availability_date": "11/29/26 - 12/01/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -3645,7 +3831,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/01/26 - 12/06/26",
+    "availability_date": "11/30/26 - 12/05/26",
     "base_price": 41495,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -3696,40 +3882,8 @@
     "year": 2026
   },
   {
-    "adjustments": 200,
-    "availability_date": "12/14/26",
-    "base_price": 39095,
-    "dealer_accessories": null,
-    "dealer_accessories_price": null,
-    "dealer_name": "Burien Toyota",
-    "dealer_url": "https://www.burientoyota.com/new-vehicles/?model=RAV4&yr=2026",
-    "detail_url": "https://www.burientoyota.com/vehicle/New/2026/Toyota/RAV4/2T36CRAV6TW140294/",
-    "drivetrain": "AWD",
-    "exterior_color": "Wind Chill Pearl",
-    "interior_color": "Black SofTex trim",
-    "model_code": "4444",
-    "msrp": 39945,
-    "packages": [
-      {
-        "name": "Premium Paint",
-        "price": 475
-      },
-      {
-        "name": "Weather Package",
-        "price": 375
-      }
-    ],
-    "status": "Sale Pending - In Transit",
-    "stock_number": "51757",
-    "total_packages_price": 850,
-    "total_price": 40145,
-    "trim": "XLE Premium",
-    "vin": "2T36CRAV6TW140294",
-    "year": "2026"
-  },
-  {
     "adjustments": null,
-    "availability_date": "12/15/26",
+    "availability_date": "12/14/26",
     "base_price": 44895,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -3885,7 +4039,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/22/26",
+    "availability_date": "12/23/26",
     "base_price": 34895,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -3922,7 +4076,7 @@
     "dealer_accessories": null,
     "dealer_accessories_price": null,
     "dealer_name": "Toyota of Puyallup",
-    "dealer_url": "https://www.toyotaofpuyallup.com/inventory/new/toyota/rav4?paymenttype=cash&years=2026&sorttype=priceltoh&instock=true&intransit=true&inproduction=true&page=4",
+    "dealer_url": "https://www.toyotaofpuyallup.com/inventory/new/toyota/rav4?paymenttype=cash&years=2026&sorttype=priceltoh&instock=true&intransit=true&inproduction=true&page=3",
     "detail_url": "https://www.toyotaofpuyallup.com/viewdetails/new/2t36crav6tw48d966/2026-toyota-rav4-sport-utility?type=cash",
     "drivetrain": "AWD",
     "exterior_color": "Blueprint",
@@ -4098,7 +4252,7 @@
     "dealer_accessories": null,
     "dealer_accessories_price": null,
     "dealer_name": "Swickard Toyota",
-    "dealer_url": "https://www.swickardtoyota.com/searchnew.aspx?yearrange=2026-2026&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=5",
+    "dealer_url": "https://www.swickardtoyota.com/searchnew.aspx?yearrange=2026-2026&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=4",
     "detail_url": "https://www.swickardtoyota.com/new-Edmonds-2026-Toyota-RAV4+Limited-+-2T36CRAV6TW48I004",
     "drivetrain": null,
     "exterior_color": "Meteor Shower",
@@ -4193,7 +4347,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/01/26 - 12/06/26",
+    "availability_date": "11/30/26 - 12/04/26",
     "base_price": 34895,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -4229,7 +4383,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/18/26",
+    "availability_date": "12/19/26",
     "base_price": 39095,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -4261,7 +4415,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/08/26-12/20/26",
+    "availability_date": "12/08/26-12/21/26",
     "base_price": 35483,
     "dealer_accessories_price": null,
     "dealer_name": "Marysville Toyota",
@@ -4283,50 +4437,15 @@
   },
   {
     "adjustments": 200,
-    "availability_date": "12/21/26",
-    "base_price": 39095,
-    "dealer_accessories": null,
-    "dealer_accessories_price": null,
-    "dealer_name": "Burien Toyota",
-    "dealer_url": "https://www.burientoyota.com/new-vehicles/?model=RAV4&yr=2026",
-    "detail_url": "https://www.burientoyota.com/vehicle/New/2026/Toyota/RAV4/2T36CRAV7TC48I787/",
-    "drivetrain": "AWD",
-    "exterior_color": "Ice Cap",
-    "interior_color": "Harvest Beige SofTex trim",
-    "model_code": "4444",
-    "msrp": 40339,
-    "packages": [
-      {
-        "name": "All-Weather Liner Package",
-        "price": 339
-      },
-      {
-        "name": "Rear Cargo Lamps",
-        "price": 425
-      },
-      {
-        "name": "Toyota Multimedia Screen Protector",
-        "price": 105
-      },
-      {
-        "name": "Weather Package",
-        "price": 375
-      }
-    ],
-    "status": "Sale Pending - In Production",
-    "stock_number": "",
-    "total_packages_price": 1244,
-    "total_price": 40539,
-    "trim": "XLE Premium",
-    "vin": "2T36CRAV7TC48I787",
-    "year": "2026"
-  },
-  {
-    "adjustments": 730,
     "availability_date": null,
     "base_price": 37695,
-    "dealer_accessories": null,
-    "dealer_accessories_price": null,
+    "dealer_accessories": [
+      {
+        "name": "z360SHIELD -PAINTSHIELD AND INTERIORSHIELD",
+        "price": 3991
+      }
+    ],
+    "dealer_accessories_price": 3991,
     "dealer_name": "Swickard Toyota",
     "dealer_url": "https://www.swickardtoyota.com/searchnew.aspx?yearrange=2026-2026&ModelAndTrim=RAV4&st=Price+asc&pn=12",
     "detail_url": "https://www.swickardtoyota.com/new-Edmonds-2026-Toyota-RAV4+SE-+-2T36CRAV7TW127246",
@@ -4372,7 +4491,7 @@
     "status": "In Stock",
     "stock_number": "W127246",
     "total_packages_price": 2974,
-    "total_price": 41399,
+    "total_price": 44860,
     "trim": "SE",
     "vin": "2T36CRAV7TW127246",
     "year": "2026"
@@ -4408,46 +4527,6 @@
     "trim": "Limited",
     "vin": "2T36CRAV7TW131944",
     "year": "2026"
-  },
-  {
-    "adjustments": null,
-    "availability_date": "11/26/26",
-    "base_price": 37695,
-    "dealer_accessories": null,
-    "dealer_accessories_price": null,
-    "dealer_name": "Toyota of Puyallup",
-    "dealer_url": "https://www.toyotaofpuyallup.com/inventory/new/toyota/rav4?paymenttype=cash&years=2026&sorttype=priceltoh&instock=true&intransit=true&inproduction=true&page=2",
-    "detail_url": "https://www.toyotaofpuyallup.com/viewdetails/new/2t36crav7tw135721/2026-toyota-rav4-sport-utility?type=cash",
-    "drivetrain": "AWD",
-    "exterior_color": "Ice Cap",
-    "interior_color": "Black/Blue fabric",
-    "model_code": "4524",
-    "msrp": 39659,
-    "packages": [
-      {
-        "name": "All-Weather Liner Package",
-        "price": 339
-      },
-      {
-        "name": "Convenience Package",
-        "price": 400
-      },
-      {
-        "name": "Moonroof Package",
-        "price": 850
-      },
-      {
-        "name": "Weather Package",
-        "price": 375
-      }
-    ],
-    "status": "Sale Pending - In Stock",
-    "stock_number": "T12481",
-    "total_packages_price": 1964,
-    "total_price": 39659,
-    "trim": "SE",
-    "vin": "2T36CRAV7TW135721",
-    "year": 2026
   },
   {
     "adjustments": null,
@@ -4532,7 +4611,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "11/26/26 - 11/27/26",
+    "availability_date": "11/27/26 - 11/27/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -4592,7 +4671,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "11/27/26 - 12/02/26",
+    "availability_date": "11/29/26 - 12/01/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -4632,7 +4711,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/02/26 - 12/12/26",
+    "availability_date": "12/04/26 - 12/13/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -4823,6 +4902,78 @@
     "year": 2026
   },
   {
+    "adjustments": -1215,
+    "availability_date": "12/18/26",
+    "base_price": 37695,
+    "dealer_accessories": null,
+    "dealer_accessories_price": null,
+    "dealer_name": "Burien Toyota",
+    "dealer_url": "https://www.burientoyota.com/new-vehicles/?model=RAV4&yr=2026",
+    "detail_url": "https://www.burientoyota.com/vehicle/New/2026/Toyota/RAV4/2T36CRAV7TW143219/",
+    "drivetrain": "AWD",
+    "exterior_color": "Midnight Black Metallic",
+    "interior_color": "Black/Blue fabric",
+    "model_code": "4524",
+    "msrp": 41909,
+    "packages": [
+      {
+        "name": "All-Weather Liner Package",
+        "price": 339
+      },
+      {
+        "name": "Convenience Package",
+        "price": 400
+      },
+      {
+        "name": "Door Edge Guards",
+        "price": 165
+      },
+      {
+        "name": "Illuminated Door Sills",
+        "price": 395
+      },
+      {
+        "name": "Illuminated Front Badge",
+        "price": 330
+      },
+      {
+        "name": "Low Profile Cross Bars",
+        "price": 320
+      },
+      {
+        "name": "Moonroof Package",
+        "price": 850
+      },
+      {
+        "name": "Mudguards",
+        "price": 160
+      },
+      {
+        "name": "Rear Cargo Lamps",
+        "price": 425
+      },
+      {
+        "name": "SiriusXM\u00ae Trial Offering: 33 Months",
+        "price": 350
+      },
+      {
+        "name": "Toyota Multimedia Screen Protector",
+        "price": 105
+      },
+      {
+        "name": "Weather Package",
+        "price": 375
+      }
+    ],
+    "status": "In Transit",
+    "stock_number": "51781",
+    "total_packages_price": 4214,
+    "total_price": 40694,
+    "trim": "SE",
+    "vin": "2T36CRAV7TW143219",
+    "year": "2026"
+  },
+  {
     "adjustments": 400,
     "availability_date": "12/20/26",
     "base_price": 37695,
@@ -4876,28 +5027,6 @@
     "total_price": 41163,
     "trim": "SE",
     "vin": "2T36CRAV7TW143429",
-    "year": "2026"
-  },
-  {
-    "adjustments": null,
-    "availability_date": null,
-    "base_price": 46083,
-    "dealer_accessories_price": null,
-    "dealer_name": "Marysville Toyota",
-    "dealer_url": "https://www.marysvilletoyota.com/new-vehicles/rav4/?_dFR%5Bmake%5D%5B0%5D=Toyota&_dFR%5Bmodel_slug%5D%5B0%5D=RAV4&_dFR%5Bmodel_slug%5D%5B1%5D=RAV4%2520Hybrid&_dFR%5Btype%5D%5B0%5D=New&_dFR%5Byear%5D%5B0%5D=2026",
-    "detail_url": "https://www.marysvilletoyota.com/inventory/new-2026-toyota-rav4-limited-awd-hybrid-awd-2t36crav7tw47f908/",
-    "drivetrain": "AWD",
-    "exterior_color": "Meteor Shower",
-    "interior_color": "Black SofTex trim",
-    "model_code": "4534",
-    "msrp": 46083,
-    "packages": null,
-    "status": "In Production",
-    "stock_number": null,
-    "total_packages_price": null,
-    "total_price": 46083,
-    "trim": "Limited",
-    "vin": "2T36CRAV7TW47F908",
     "year": "2026"
   },
   {
@@ -5202,7 +5331,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/3/2026",
+    "availability_date": "12/2/2026",
     "base_price": 34895,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -5292,7 +5421,7 @@
         "price": 850
       }
     ],
-    "status": "In Stock",
+    "status": "Sale Pending - In Stock",
     "stock_number": "T12406",
     "total_packages_price": 850,
     "total_price": 42345,
@@ -5424,7 +5553,7 @@
   },
   {
     "adjustments": 200,
-    "availability_date": "12/16/26",
+    "availability_date": "12/14/26",
     "base_price": 41495,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -5491,7 +5620,7 @@
     "year": "2026"
   },
   {
-    "adjustments": null,
+    "adjustments": 699,
     "availability_date": "12/14/26",
     "base_price": 42895,
     "dealer_accessories": null,
@@ -5541,7 +5670,7 @@
     "status": "In Transit",
     "stock_number": "TW141723",
     "total_packages_price": 3854,
-    "total_price": 46749,
+    "total_price": 47448,
     "trim": "XSE",
     "vin": "2T36CRAV8TW141723",
     "year": "2026"
@@ -5553,7 +5682,7 @@
     "dealer_accessories": null,
     "dealer_accessories_price": null,
     "dealer_name": "Toyota of Lake City",
-    "dealer_url": "https://www.toyotaoflakecity.com/searchnew.aspx?yearrange=2026-2026&Make=Toyota&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=4",
+    "dealer_url": "https://www.toyotaoflakecity.com/searchnew.aspx?yearrange=2026-2026&Make=Toyota&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=3",
     "detail_url": "https://www.toyotaoflakecity.com/new-Seattle-2026-Toyota-RAV4-Woodland-2T36CRAV8TW141852",
     "drivetrain": "AWD",
     "exterior_color": "Midnight Black Metallic",
@@ -5576,59 +5705,39 @@
   },
   {
     "adjustments": 200,
-    "availability_date": "12/17/26",
-    "base_price": 42895,
+    "availability_date": "12/16/26",
+    "base_price": 44895,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
     "dealer_name": "Burien Toyota",
     "dealer_url": "https://www.burientoyota.com/new-vehicles/?model=RAV4&yr=2026",
-    "detail_url": "https://www.burientoyota.com/vehicle/New/2026/Toyota/RAV4/2T36CRAV8TW142127/",
+    "detail_url": "https://www.burientoyota.com/vehicle/New/2026/Toyota/RAV4/2T36CRAV8TW142287/",
     "drivetrain": "AWD",
-    "exterior_color": "Meteor Shower with Midnight Black Metallic roof",
-    "interior_color": "Black/Blue SofTex/fabric mixed media trim",
-    "model_code": "4530",
-    "msrp": 46274,
+    "exterior_color": "Blueprint",
+    "interior_color": "Black SofTex trim",
+    "model_code": "4534",
+    "msrp": 45834,
     "packages": [
+      {
+        "name": "10-In. Color Head-Up Display (HUD)",
+        "price": 600
+      },
       {
         "name": "All-Weather Liner Package",
         "price": 339
-      },
-      {
-        "name": "JBL\u00ae Premium Audio Package",
-        "price": 620
-      },
-      {
-        "name": "Panoramic Moonroof Package",
-        "price": 700
-      },
-      {
-        "name": "Rear Cargo Lamps",
-        "price": 425
-      },
-      {
-        "name": "Two-Tone Exterior Paint",
-        "price": 500
-      },
-      {
-        "name": "Weather Package",
-        "price": 375
-      },
-      {
-        "name": "XSE Driver Assist Package",
-        "price": 420
       }
     ],
     "status": "Sale Pending - In Transit",
-    "stock_number": "51772",
-    "total_packages_price": 3379,
-    "total_price": 46474,
-    "trim": "XSE",
-    "vin": "2T36CRAV8TW142127",
+    "stock_number": "51776",
+    "total_packages_price": 939,
+    "total_price": 46034,
+    "trim": "Limited",
+    "vin": "2T36CRAV8TW142287",
     "year": "2026"
   },
   {
     "adjustments": null,
-    "availability_date": "12/19/26",
+    "availability_date": "12/18/26",
     "base_price": 41495,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -5680,7 +5789,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/18/26",
+    "availability_date": "12/19/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -5720,7 +5829,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/10/26-12/20/26",
+    "availability_date": "12/10/26-12/21/26",
     "base_price": 45349,
     "dealer_accessories_price": null,
     "dealer_name": "Marysville Toyota",
@@ -5741,49 +5850,13 @@
     "year": "2026"
   },
   {
-    "adjustments": 200,
-    "availability_date": "12/24/26",
-    "base_price": 39095,
-    "dealer_accessories": null,
-    "dealer_accessories_price": null,
-    "dealer_name": "Burien Toyota",
-    "dealer_url": "https://www.burientoyota.com/new-vehicles/?model=RAV4&yr=2026",
-    "detail_url": "https://www.burientoyota.com/vehicle/New/2026/Toyota/RAV4/2T36CRAV8TW145061/",
-    "drivetrain": "AWD",
-    "exterior_color": "Wind Chill Pearl",
-    "interior_color": "Black SofTex trim",
-    "model_code": "4444",
-    "msrp": 40284,
-    "packages": [
-      {
-        "name": "All-Weather Liner Package",
-        "price": 339
-      },
-      {
-        "name": "Premium Paint",
-        "price": 475
-      },
-      {
-        "name": "Weather Package",
-        "price": 375
-      }
-    ],
-    "status": "Sale Pending - In Transit",
-    "stock_number": "51812",
-    "total_packages_price": 1189,
-    "total_price": 40484,
-    "trim": "XLE Premium",
-    "vin": "2T36CRAV8TW145061",
-    "year": "2026"
-  },
-  {
     "adjustments": null,
     "availability_date": "12/24/26",
     "base_price": 41495,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
     "dealer_name": "Toyota of Bellevue",
-    "dealer_url": "https://www.toyotaofbellevue.com/searchnew.aspx?year=2026&make=toyota&model=rav4&st=Price+asc&pn=12&pt=3",
+    "dealer_url": "https://www.toyotaofbellevue.com/searchnew.aspx?year=2026&make=toyota&model=rav4&st=Price+asc&pn=12&pt=2",
     "detail_url": "https://www.toyotaofbellevue.com/new-Bellevue-2026-Toyota-RAV4-Woodland-2T36CRAV8TW145755",
     "drivetrain": "AWD",
     "exterior_color": "Ice Cap",
@@ -5818,7 +5891,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/11/26-12/26/26",
+    "availability_date": "12/12/26-12/26/26",
     "base_price": 38569,
     "dealer_accessories_price": null,
     "dealer_name": "Marysville Toyota",
@@ -5928,7 +6001,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/12/26 - 12/29/26",
+    "availability_date": "12/12/26 - 12/28/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -5989,7 +6062,7 @@
     "dealer_accessories": null,
     "dealer_accessories_price": null,
     "dealer_name": "Swickard Toyota",
-    "dealer_url": "https://www.swickardtoyota.com/searchnew.aspx?yearrange=2026-2026&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=5",
+    "dealer_url": "https://www.swickardtoyota.com/searchnew.aspx?yearrange=2026-2026&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=4",
     "detail_url": "https://www.swickardtoyota.com/new-Edmonds-2026-Toyota-RAV4+XSE-+-2T36CRAV8TW48F346",
     "drivetrain": null,
     "exterior_color": "Midnight Black Metallic",
@@ -6052,7 +6125,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "11/27/26 - 12/02/26",
+    "availability_date": "11/29/26 - 12/01/26",
     "base_price": 39095,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -6088,7 +6161,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/16/26",
+    "availability_date": "12/15/26",
     "base_price": 39095,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -6141,69 +6214,13 @@
     "year": "2026"
   },
   {
-    "adjustments": 200,
-    "availability_date": null,
-    "base_price": 44895,
-    "dealer_accessories": null,
-    "dealer_accessories_price": null,
-    "dealer_name": "Burien Toyota",
-    "dealer_url": "https://www.burientoyota.com/new-vehicles/?model=RAV4&yr=2026",
-    "detail_url": "https://www.burientoyota.com/vehicle/New/2026/Toyota/RAV4/2T36CRAV9TW133775/",
-    "drivetrain": "AWD",
-    "exterior_color": "Wind Chill Pearl",
-    "interior_color": "Light Gray SofTex trim",
-    "model_code": "4534",
-    "msrp": 47243,
-    "packages": [
-      {
-        "name": "10-In. Color Head-Up Display (HUD)",
-        "price": 600
-      },
-      {
-        "name": "All-Weather Liner Package",
-        "price": 339
-      },
-      {
-        "name": "Alloy Wheel Locks: Chrome",
-        "price": 90
-      },
-      {
-        "name": "Door Edge Guards",
-        "price": 165
-      },
-      {
-        "name": "Door Sill Protectors",
-        "price": 199
-      },
-      {
-        "name": "Low Profile Cross Bars",
-        "price": 320
-      },
-      {
-        "name": "Mudguards",
-        "price": 160
-      },
-      {
-        "name": "Premium Paint",
-        "price": 475
-      }
-    ],
-    "status": "Sale Pending - In Stock",
-    "stock_number": "51687",
-    "total_packages_price": 2348,
-    "total_price": 47443,
-    "trim": "Limited",
-    "vin": "2T36CRAV9TW133775",
-    "year": "2026"
-  },
-  {
     "adjustments": null,
     "availability_date": "11/25/26",
     "base_price": 39095,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
     "dealer_name": "Toyota of Puyallup",
-    "dealer_url": "https://www.toyotaofpuyallup.com/inventory/new/toyota/rav4?paymenttype=cash&years=2026&sorttype=priceltoh&instock=true&intransit=true&inproduction=true&page=3",
+    "dealer_url": "https://www.toyotaofpuyallup.com/inventory/new/toyota/rav4?paymenttype=cash&years=2026&sorttype=priceltoh&instock=true&intransit=true&inproduction=true&page=2",
     "detail_url": "https://www.toyotaofpuyallup.com/viewdetails/new/2t36crav9tw133811/2026-toyota-rav4-sport-utility?type=cash",
     "drivetrain": "AWD",
     "exterior_color": "Wind Chill Pearl",
@@ -6318,7 +6335,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/16/26",
+    "availability_date": "12/14/26",
     "base_price": 44895,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -6361,65 +6378,13 @@
     "year": 2026
   },
   {
-    "adjustments": 200,
-    "availability_date": "12/17/26",
-    "base_price": 42895,
-    "dealer_accessories": null,
-    "dealer_accessories_price": null,
-    "dealer_name": "Burien Toyota",
-    "dealer_url": "https://www.burientoyota.com/new-vehicles/?model=RAV4&yr=2026",
-    "detail_url": "https://www.burientoyota.com/vehicle/New/2026/Toyota/RAV4/2T36CRAV9TW142105/",
-    "drivetrain": "AWD",
-    "exterior_color": "Wind Chill Pearl with Midnight Black Metallic roof",
-    "interior_color": "Black/Blue SofTex/fabric mixed media trim",
-    "model_code": "4530",
-    "msrp": 46324,
-    "packages": [
-      {
-        "name": "All-Weather Liner Package",
-        "price": 339
-      },
-      {
-        "name": "JBL\u00ae Premium Audio Package",
-        "price": 620
-      },
-      {
-        "name": "Panoramic Moonroof Package",
-        "price": 700
-      },
-      {
-        "name": "Premium Paint",
-        "price": 475
-      },
-      {
-        "name": "Two-Tone Exterior Paint",
-        "price": 500
-      },
-      {
-        "name": "Weather Package",
-        "price": 375
-      },
-      {
-        "name": "XSE Driver Assist Package",
-        "price": 420
-      }
-    ],
-    "status": "Sale Pending - In Transit",
-    "stock_number": "51773",
-    "total_packages_price": 3429,
-    "total_price": 46524,
-    "trim": "XSE",
-    "vin": "2T36CRAV9TW142105",
-    "year": "2026"
-  },
-  {
     "adjustments": 400,
     "availability_date": "12/18/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
     "dealer_name": "Swickard Toyota",
-    "dealer_url": "https://www.swickardtoyota.com/searchnew.aspx?yearrange=2026-2026&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=3",
+    "dealer_url": "https://www.swickardtoyota.com/searchnew.aspx?yearrange=2026-2026&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=2",
     "detail_url": "https://www.swickardtoyota.com/new-Edmonds-2026-Toyota-RAV4+SE-+-2T36CRAV9TW142394",
     "drivetrain": null,
     "exterior_color": "Storm Cloud",
@@ -6478,7 +6443,7 @@
   },
   {
     "adjustments": 945,
-    "availability_date": "12/20/26",
+    "availability_date": "12/21/26",
     "base_price": 44895,
     "dealer_accessories": [
       {
@@ -6531,7 +6496,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/22/26",
+    "availability_date": "12/23/26",
     "base_price": 44895,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -6941,66 +6906,6 @@
     "year": "2026"
   },
   {
-    "adjustments": 400,
-    "availability_date": null,
-    "base_price": 37695,
-    "dealer_accessories": null,
-    "dealer_accessories_price": null,
-    "dealer_name": "Swickard Toyota",
-    "dealer_url": "https://www.swickardtoyota.com/searchnew.aspx?yearrange=2026-2026&ModelAndTrim=RAV4&st=Price+asc&pn=12",
-    "detail_url": "https://www.swickardtoyota.com/new-Edmonds-2026-Toyota-RAV4+SE-+-2T36CRAVXTW133557",
-    "drivetrain": "AWD",
-    "exterior_color": "Midnight Black Metallic",
-    "interior_color": "Black/Blue Fabric",
-    "model_code": "4524",
-    "msrp": 40898,
-    "packages": [
-      {
-        "name": "All-Weather Liner Package",
-        "price": 339
-      },
-      {
-        "name": "Convenience Package",
-        "price": 400
-      },
-      {
-        "name": "Door Edge Guards",
-        "price": 165
-      },
-      {
-        "name": "Door Sill Protectors",
-        "price": 199
-      },
-      {
-        "name": "Low Profile Cross Bars",
-        "price": 320
-      },
-      {
-        "name": "Moonroof Package",
-        "price": 850
-      },
-      {
-        "name": "Rear Bumper Protector",
-        "price": 130
-      },
-      {
-        "name": "Rear Cargo Lamps",
-        "price": 425
-      },
-      {
-        "name": "Weather Package",
-        "price": 375
-      }
-    ],
-    "status": "In Stock",
-    "stock_number": "W133557",
-    "total_packages_price": 3203,
-    "total_price": 41298,
-    "trim": "SE",
-    "vin": "2T36CRAVXTW133557",
-    "year": "2026"
-  },
-  {
     "adjustments": null,
     "availability_date": null,
     "base_price": 42995,
@@ -7024,12 +6929,12 @@
   },
   {
     "adjustments": 400,
-    "availability_date": "12/18/26",
+    "availability_date": "12/19/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
     "dealer_name": "Swickard Toyota",
-    "dealer_url": "https://www.swickardtoyota.com/searchnew.aspx?yearrange=2026-2026&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=3",
+    "dealer_url": "https://www.swickardtoyota.com/searchnew.aspx?yearrange=2026-2026&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=2",
     "detail_url": "https://www.swickardtoyota.com/new-Edmonds-2026-Toyota-RAV4+SE-+-2T36CRAVXTW137706",
     "drivetrain": null,
     "exterior_color": "Ice Cap",
@@ -7088,7 +6993,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/3/2026",
+    "availability_date": "12/2/2026",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -7128,7 +7033,7 @@
   },
   {
     "adjustments": 200,
-    "availability_date": "12/16/26",
+    "availability_date": "12/14/26",
     "base_price": 41495,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -7204,7 +7109,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/20/26",
+    "availability_date": "12/19/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -7304,7 +7209,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/10/26 - 12/19/26",
+    "availability_date": "12/09/26 - 12/17/26",
     "base_price": 42895,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -7665,39 +7570,7 @@
     "year": "2026"
   },
   {
-    "adjustments": null,
-    "availability_date": "11/25/26",
-    "base_price": 37695,
-    "dealer_accessories": null,
-    "dealer_accessories_price": null,
-    "dealer_name": "Toyota of Puyallup",
-    "dealer_url": "https://www.toyotaofpuyallup.com/inventory/new/toyota/rav4?paymenttype=cash&years=2026&sorttype=priceltoh",
-    "detail_url": "https://www.toyotaofpuyallup.com/viewdetails/new/2t36drbv2tw036994/2026-toyota-rav4-sport-utility?type=cash",
-    "drivetrain": "FWD",
-    "exterior_color": "Meteor Shower",
-    "interior_color": "Black SofTex trim",
-    "model_code": "4527",
-    "msrp": 38409,
-    "packages": [
-      {
-        "name": "All-Weather Liner Package",
-        "price": 339
-      },
-      {
-        "name": "Weather Package",
-        "price": 375
-      }
-    ],
-    "status": "In Stock",
-    "stock_number": "T12459",
-    "total_packages_price": 714,
-    "total_price": 38409,
-    "trim": "XLE Premium",
-    "vin": "2T36DRBV2TW036994",
-    "year": 2026
-  },
-  {
-    "adjustments": null,
+    "adjustments": 699,
     "availability_date": "12/03/26",
     "base_price": 37695,
     "dealer_accessories": null,
@@ -7727,7 +7600,7 @@
     "status": "In Transit",
     "stock_number": "TW038230",
     "total_packages_price": 874,
-    "total_price": 38569,
+    "total_price": 39268,
     "trim": "XLE Premium",
     "vin": "2T36DRBV2TW038230",
     "year": "2026"
@@ -7765,8 +7638,8 @@
     "year": 2026
   },
   {
-    "adjustments": null,
-    "availability_date": "12/16/26",
+    "adjustments": 699,
+    "availability_date": "12/15/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -7795,7 +7668,7 @@
     "status": "In Transit",
     "stock_number": "TW038432",
     "total_packages_price": 874,
-    "total_price": 38569,
+    "total_price": 39268,
     "trim": "XLE Premium",
     "vin": "2T36DRBV3TW038432",
     "year": "2026"
@@ -7874,7 +7747,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "11/27/26 - 12/02/26",
+    "availability_date": "11/29/26 - 12/01/26",
     "base_price": 36295,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -7984,47 +7857,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "11/26/26",
-    "base_price": 36295,
-    "dealer_accessories": null,
-    "dealer_accessories_price": null,
-    "dealer_name": "Toyota of Puyallup",
-    "dealer_url": "https://www.toyotaofpuyallup.com/inventory/new/toyota/rav4?paymenttype=cash&years=2026&sorttype=priceltoh",
-    "detail_url": "https://www.toyotaofpuyallup.com/viewdetails/new/2t36drbv6tw037369/2026-toyota-rav4-sport-utility?type=cash",
-    "drivetrain": "FWD",
-    "exterior_color": "Storm Cloud",
-    "interior_color": "Black/Blue fabric",
-    "model_code": "4523",
-    "msrp": 38119,
-    "packages": [
-      {
-        "name": "All Weather Floor Liners",
-        "price": 199
-      },
-      {
-        "name": "Convenience Package",
-        "price": 400
-      },
-      {
-        "name": "Moonroof Package",
-        "price": 850
-      },
-      {
-        "name": "Weather Package",
-        "price": 375
-      }
-    ],
-    "status": "In Stock",
-    "stock_number": "T12480",
-    "total_packages_price": 1824,
-    "total_price": 38119,
-    "trim": "SE",
-    "vin": "2T36DRBV6TW037369",
-    "year": 2026
-  },
-  {
-    "adjustments": null,
-    "availability_date": "11/27/26 - 12/02/26",
+    "availability_date": "11/29/26 - 12/01/26",
     "base_price": 36295,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -8068,7 +7901,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/03/26 - 12/14/26",
+    "availability_date": "12/02/26 - 12/13/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -8104,7 +7937,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/19/26",
+    "availability_date": "12/18/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -8136,7 +7969,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/18/26",
+    "availability_date": "12/19/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -8249,71 +8082,23 @@
   {
     "adjustments": 699,
     "availability_date": null,
-    "base_price": 37695,
-    "dealer_accessories": null,
+    "base_price": 41439,
     "dealer_accessories_price": null,
     "dealer_name": "Toyota of Bellevue",
     "dealer_url": "https://www.toyotaofbellevue.com/searchnew.aspx?year=2026&make=toyota&model=rav4&st=Price+asc&pn=12&pt=2",
     "detail_url": "https://www.toyotaofbellevue.com/new-Bellevue-2026-Toyota-RAV4-XLE+Premium-2T36DRBV7TW034271",
-    "drivetrain": "FWD",
+    "drivetrain": null,
     "exterior_color": "Midnight Black Metallic",
-    "interior_color": "Black Softex Trim",
+    "interior_color": "Black",
     "model_code": "4527",
     "msrp": 41439,
-    "packages": [
-      {
-        "name": "All-Weather Liner Package",
-        "price": 339
-      },
-      {
-        "name": "Panoramic Moonroof Package",
-        "price": 1850
-      },
-      {
-        "name": "Rear Cargo Lamps",
-        "price": 425
-      },
-      {
-        "name": "Toyota Multimedia Screen Protector",
-        "price": 105
-      },
-      {
-        "name": "Weather Package",
-        "price": 375
-      },
-      {
-        "name": "XLE Driver Assist Package",
-        "price": 650
-      }
-    ],
+    "packages": null,
     "status": "In Stock",
     "stock_number": "TW034271",
-    "total_packages_price": 3744,
+    "total_packages_price": null,
     "total_price": 42138,
     "trim": "XLE Premium",
     "vin": "2T36DRBV7TW034271",
-    "year": "2026"
-  },
-  {
-    "adjustments": null,
-    "availability_date": "12/13/26-01/07/27",
-    "base_price": 38259,
-    "dealer_accessories_price": null,
-    "dealer_name": "Marysville Toyota",
-    "dealer_url": "https://www.marysvilletoyota.com/new-vehicles/rav4/?_dFR%5Bmake%5D%5B0%5D=Toyota&_dFR%5Bmodel_slug%5D%5B0%5D=RAV4&_dFR%5Bmodel_slug%5D%5B1%5D=RAV4%2520Hybrid&_dFR%5Btype%5D%5B0%5D=New&_dFR%5Byear%5D%5B0%5D=2026",
-    "detail_url": "https://www.marysvilletoyota.com/inventory/new-2026-toyota-rav4-se-fwd-hybrid-fwd-2t36drbv7tw48f978/",
-    "drivetrain": "FWD",
-    "exterior_color": "Storm Cloud",
-    "interior_color": "Black/Blue fabric",
-    "model_code": "4523",
-    "msrp": 38259,
-    "packages": null,
-    "status": "In Production",
-    "stock_number": null,
-    "total_packages_price": null,
-    "total_price": 38259,
-    "trim": "SE",
-    "vin": "2T36DRBV7TW48F978",
     "year": "2026"
   },
   {
@@ -8323,7 +8108,7 @@
     "dealer_accessories": null,
     "dealer_accessories_price": null,
     "dealer_name": "Toyota of Puyallup",
-    "dealer_url": "https://www.toyotaofpuyallup.com/inventory/new/toyota/rav4?paymenttype=cash&years=2026&sorttype=priceltoh&instock=true&intransit=true&inproduction=true&page=3",
+    "dealer_url": "https://www.toyotaofpuyallup.com/inventory/new/toyota/rav4?paymenttype=cash&years=2026&sorttype=priceltoh&instock=true&intransit=true&inproduction=true&page=2",
     "detail_url": "https://www.toyotaofpuyallup.com/viewdetails/new/2t36drbv7tw48i413/2026-toyota-rav4-sport-utility?type=cash",
     "drivetrain": "FWD",
     "exterior_color": "Blueprint",
@@ -8499,7 +8284,7 @@
     "year": "2026"
   },
   {
-    "adjustments": null,
+    "adjustments": 699,
     "availability_date": "12/14/26",
     "base_price": 37695,
     "dealer_accessories": null,
@@ -8533,14 +8318,14 @@
     "status": "In Transit",
     "stock_number": "TW038483",
     "total_packages_price": 1349,
-    "total_price": 39044,
+    "total_price": 39743,
     "trim": "XLE Premium",
     "vin": "2T36DRBV9TW038483",
     "year": "2026"
   },
   {
     "adjustments": null,
-    "availability_date": "12/18/26",
+    "availability_date": "12/19/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -8691,8 +8476,68 @@
     "year": "2026"
   },
   {
+    "adjustments": 200,
+    "availability_date": "12/06/26",
+    "base_price": 39095,
+    "dealer_accessories": null,
+    "dealer_accessories_price": null,
+    "dealer_name": "Burien Toyota",
+    "dealer_url": "https://www.burientoyota.com/new-vehicles/?model=RAV4&yr=2026",
+    "detail_url": "https://www.burientoyota.com/vehicle/New/2026/Toyota/RAV4/4T36CRAV0TU027330/",
+    "drivetrain": "AWD",
+    "exterior_color": "Midnight Black Metallic",
+    "interior_color": "Black SofTex trim",
+    "model_code": "4444",
+    "msrp": 43158,
+    "packages": [
+      {
+        "name": "All-Weather Liner Package",
+        "price": 339
+      },
+      {
+        "name": "Blackout Emblem Overlays",
+        "price": 89
+      },
+      {
+        "name": "Door Panel Scuff Protectors",
+        "price": 130
+      },
+      {
+        "name": "Emergency Assistance Kit",
+        "price": 75
+      },
+      {
+        "name": "Panoramic Moonroof Package",
+        "price": 1850
+      },
+      {
+        "name": "Rear Bumper Protector",
+        "price": 130
+      },
+      {
+        "name": "Rear Cargo Lamps",
+        "price": 425
+      },
+      {
+        "name": "Weather Package",
+        "price": 375
+      },
+      {
+        "name": "XLE Driver Assist Package",
+        "price": 650
+      }
+    ],
+    "status": "Sale Pending - In Transit",
+    "stock_number": "51730",
+    "total_packages_price": 4063,
+    "total_price": 43358,
+    "trim": "XLE Premium",
+    "vin": "4T36CRAV0TU027330",
+    "year": "2026"
+  },
+  {
     "adjustments": null,
-    "availability_date": "12/01/26-12/09/26",
+    "availability_date": "12/01/26-12/08/26",
     "base_price": 35908,
     "dealer_accessories_price": null,
     "dealer_name": "Marysville Toyota",
@@ -8762,7 +8607,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/13/26 - 12/24/26",
+    "availability_date": "12/13/26 - 12/22/26",
     "base_price": 39095,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -8862,7 +8707,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/01/26 - 12/06/26",
+    "availability_date": "11/30/26 - 12/05/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -8911,6 +8756,28 @@
     "trim": "SE",
     "vin": "4T36CRAV1TU025618",
     "year": 2026
+  },
+  {
+    "adjustments": null,
+    "availability_date": "11/27/26-11/30/26",
+    "base_price": 40573,
+    "dealer_accessories_price": null,
+    "dealer_name": "Marysville Toyota",
+    "dealer_url": "https://www.marysvilletoyota.com/new-vehicles/rav4/?_dFR%5Bmake%5D%5B0%5D=Toyota&_dFR%5Bmodel_slug%5D%5B0%5D=RAV4&_dFR%5Bmodel_slug%5D%5B1%5D=RAV4%2520Hybrid&_dFR%5Btype%5D%5B0%5D=New&_dFR%5Byear%5D%5B0%5D=2026",
+    "detail_url": "https://www.marysvilletoyota.com/inventory/new-2026-toyota-rav4-xle-premium-awd-hybrid-awd-4t36crav1tu026011/",
+    "drivetrain": "AWD",
+    "exterior_color": "Blueprint",
+    "interior_color": "Black SofTex trim",
+    "model_code": "4444",
+    "msrp": 40573,
+    "packages": null,
+    "status": "In Transit",
+    "stock_number": "T1393",
+    "total_packages_price": null,
+    "total_price": 40573,
+    "trim": "XLE Premium",
+    "vin": "4T36CRAV1TU026011",
+    "year": "2026"
   },
   {
     "adjustments": null,
@@ -9040,7 +8907,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "11/26/26 - 11/27/26",
+    "availability_date": "11/27/26 - 11/27/26",
     "base_price": 39095,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -9084,7 +8951,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/25/26",
+    "availability_date": "12/23/26",
     "base_price": 39095,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -9143,7 +9010,7 @@
     "dealer_accessories": null,
     "dealer_accessories_price": null,
     "dealer_name": "Toyota of Bellevue",
-    "dealer_url": "https://www.toyotaofbellevue.com/searchnew.aspx?year=2026&make=toyota&model=rav4&st=Price+asc&pn=12&pt=2",
+    "dealer_url": "https://www.toyotaofbellevue.com/searchnew.aspx?year=2026&make=toyota&model=rav4&st=Price+asc&pn=12",
     "detail_url": "https://www.toyotaofbellevue.com/new-Bellevue-2026-Toyota-RAV4-SE-4T36CRAV3TU029928",
     "drivetrain": "AWD",
     "exterior_color": "Ice Cap",
@@ -9187,7 +9054,7 @@
     "dealer_accessories": null,
     "dealer_accessories_price": null,
     "dealer_name": "Swickard Toyota",
-    "dealer_url": "https://www.swickardtoyota.com/searchnew.aspx?yearrange=2026-2026&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=2",
+    "dealer_url": "https://www.swickardtoyota.com/searchnew.aspx?yearrange=2026-2026&ModelAndTrim=RAV4&st=Price+asc&pn=12",
     "detail_url": "https://www.swickardtoyota.com/new-Edmonds-2026-Toyota-RAV4+SE-+-4T36CRAV3TU030772",
     "drivetrain": null,
     "exterior_color": "Ice Cap",
@@ -9298,7 +9165,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/01/26-12/09/26",
+    "availability_date": "12/01/26-12/08/26",
     "base_price": 40619,
     "dealer_accessories_price": null,
     "dealer_name": "Marysville Toyota",
@@ -9519,7 +9386,7 @@
     "year": "2026"
   },
   {
-    "adjustments": null,
+    "adjustments": 699,
     "availability_date": "12/06/26",
     "base_price": 37695,
     "dealer_accessories": null,
@@ -9557,7 +9424,7 @@
     "status": "In Transit",
     "stock_number": "TU026934",
     "total_packages_price": 2389,
-    "total_price": 40084,
+    "total_price": 40783,
     "trim": "SE",
     "vin": "4T36CRAV5TU026934",
     "year": "2026"
@@ -9780,7 +9647,29 @@
   },
   {
     "adjustments": -604,
-    "availability_date": "12/01/26-12/09/26",
+    "availability_date": "12/01/26-12/08/26",
+    "base_price": 40244,
+    "dealer_accessories_price": null,
+    "dealer_name": "Marysville Toyota",
+    "dealer_url": "https://www.marysvilletoyota.com/new-vehicles/rav4/?_dFR%5Bmake%5D%5B0%5D=Toyota&_dFR%5Bmodel_slug%5D%5B0%5D=RAV4&_dFR%5Bmodel_slug%5D%5B1%5D=RAV4%2520Hybrid&_dFR%5Btype%5D%5B0%5D=New&_dFR%5Byear%5D%5B0%5D=2026",
+    "detail_url": "https://www.marysvilletoyota.com/inventory/new-2026-toyota-rav4-se-awd-hybrid-awd-4t36crav7tu025641/",
+    "drivetrain": "AWD",
+    "exterior_color": "Ice Cap",
+    "interior_color": "Black/Blue fabric",
+    "model_code": "4524",
+    "msrp": 40244,
+    "packages": null,
+    "status": "In Transit",
+    "stock_number": "T1394",
+    "total_packages_price": null,
+    "total_price": 39640,
+    "trim": "SE",
+    "vin": "4T36CRAV7TU025641",
+    "year": "2026"
+  },
+  {
+    "adjustments": -604,
+    "availability_date": "12/01/26-12/08/26",
     "base_price": 40244,
     "dealer_accessories_price": null,
     "dealer_name": "Marysville Toyota",
@@ -9850,38 +9739,6 @@
     "total_price": 40898,
     "trim": "XLE Premium",
     "vin": "4T36CRAV7TU026806",
-    "year": "2026"
-  },
-  {
-    "adjustments": 200,
-    "availability_date": "12/18/26",
-    "base_price": 39095,
-    "dealer_accessories": null,
-    "dealer_accessories_price": null,
-    "dealer_name": "Burien Toyota",
-    "dealer_url": "https://www.burientoyota.com/new-vehicles/?model=RAV4&yr=2026",
-    "detail_url": "https://www.burientoyota.com/vehicle/New/2026/Toyota/RAV4/4T36CRAV7TU028894/",
-    "drivetrain": "AWD",
-    "exterior_color": "Blueprint",
-    "interior_color": "Light Gray SofTex trim",
-    "model_code": "4444",
-    "msrp": 39809,
-    "packages": [
-      {
-        "name": "All-Weather Liner Package",
-        "price": 339
-      },
-      {
-        "name": "Weather Package",
-        "price": 375
-      }
-    ],
-    "status": "Sale Pending - In Transit",
-    "stock_number": "51761",
-    "total_packages_price": 714,
-    "total_price": 40009,
-    "trim": "XLE Premium",
-    "vin": "4T36CRAV7TU028894",
     "year": "2026"
   },
   {
@@ -9969,47 +9826,7 @@
     "year": "2026"
   },
   {
-    "adjustments": null,
-    "availability_date": null,
-    "base_price": 39095,
-    "dealer_accessories": null,
-    "dealer_accessories_price": null,
-    "dealer_name": "Toyota of Lake City",
-    "dealer_url": "https://www.toyotaoflakecity.com/searchnew.aspx?yearrange=2026-2026&Make=Toyota&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=3",
-    "detail_url": "https://www.toyotaoflakecity.com/new-Seattle-2026-Toyota-RAV4-XLE+Premium-4T36CRAV8TU024482",
-    "drivetrain": "AWD",
-    "exterior_color": "Wind Chill Pearl",
-    "interior_color": "Black Softex Trim",
-    "model_code": "4444",
-    "msrp": 40373,
-    "packages": [
-      {
-        "name": "All-Weather Liner Package",
-        "price": 339
-      },
-      {
-        "name": "Blackout Emblem Overlays",
-        "price": 89
-      },
-      {
-        "name": "Premium Paint",
-        "price": 475
-      },
-      {
-        "name": "Weather Package",
-        "price": 375
-      }
-    ],
-    "status": "In Stock",
-    "stock_number": "71177",
-    "total_packages_price": 1278,
-    "total_price": 40373,
-    "trim": "XLE Premium",
-    "vin": "4T36CRAV8TU024482",
-    "year": "2026"
-  },
-  {
-    "adjustments": null,
+    "adjustments": 699,
     "availability_date": "11/28/26",
     "base_price": 39095,
     "dealer_accessories": null,
@@ -10047,13 +9864,13 @@
     "status": "In Transit",
     "stock_number": "TU026183",
     "total_packages_price": 1408,
-    "total_price": 40503,
+    "total_price": 41202,
     "trim": "XLE Premium",
     "vin": "4T36CRAV8TU026183",
     "year": "2026"
   },
   {
-    "adjustments": -3791,
+    "adjustments": 200,
     "availability_date": "12/01/26",
     "base_price": 39095,
     "dealer_accessories": [
@@ -10104,7 +9921,7 @@
     "status": "In Transit",
     "stock_number": null,
     "total_packages_price": 2398,
-    "total_price": 41693,
+    "total_price": 45684,
     "trim": "XLE Premium",
     "vin": "4T36CRAV8TU026197",
     "year": "2026"
@@ -10258,7 +10075,7 @@
     "year": "2026"
   },
   {
-    "adjustments": null,
+    "adjustments": 699,
     "availability_date": "12/17/26",
     "base_price": 39095,
     "dealer_accessories": null,
@@ -10312,7 +10129,7 @@
     "status": "In Transit",
     "stock_number": "TU029165",
     "total_packages_price": 4457,
-    "total_price": 43552,
+    "total_price": 44251,
     "trim": "XLE Premium",
     "vin": "4T36CRAVXTU029165",
     "year": "2026"
@@ -10663,51 +10480,6 @@
     "year": "2026"
   },
   {
-    "adjustments": 200,
-    "availability_date": null,
-    "base_price": 37695,
-    "dealer_accessories": [
-      {
-        "name": "z360SHIELD -PAINTSHIELD AND INTERIORSHIELD",
-        "price": 3991
-      }
-    ],
-    "dealer_accessories_price": 3991,
-    "dealer_name": "Swickard Toyota",
-    "dealer_url": "https://www.swickardtoyota.com/searchnew.aspx?yearrange=2026-2026&ModelAndTrim=RAV4&st=Price+asc&pn=12",
-    "detail_url": "https://www.swickardtoyota.com/new-Edmonds-2026-Toyota-RAV4+SE-+-JTM6CRAV3TD361316",
-    "drivetrain": "AWD",
-    "exterior_color": "Midnight Black Metallic",
-    "interior_color": "Black/Blue Fabric",
-    "model_code": "4524",
-    "msrp": 39659,
-    "packages": [
-      {
-        "name": "All-Weather Liner Package",
-        "price": 339
-      },
-      {
-        "name": "Convenience Package",
-        "price": 400
-      },
-      {
-        "name": "Moonroof Package",
-        "price": 850
-      },
-      {
-        "name": "Weather Package",
-        "price": 375
-      }
-    ],
-    "status": "In Stock",
-    "stock_number": "D361316D",
-    "total_packages_price": 1964,
-    "total_price": 43850,
-    "trim": "SE",
-    "vin": "JTM6CRAV3TD361316",
-    "year": "2026"
-  },
-  {
     "adjustments": null,
     "availability_date": null,
     "base_price": 45429,
@@ -11031,7 +10803,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "11/26/26-11/29/26",
+    "availability_date": "11/27/26-11/29/26",
     "base_price": 38409,
     "dealer_accessories_price": null,
     "dealer_name": "Marysville Toyota",
@@ -11102,62 +10874,6 @@
     "total_price": 39659,
     "trim": "SE",
     "vin": "JTM6CRAV7T141CT37",
-    "year": "2026"
-  },
-  {
-    "adjustments": null,
-    "availability_date": null,
-    "base_price": 42895,
-    "dealer_accessories": null,
-    "dealer_accessories_price": null,
-    "dealer_name": "Toyota of Lake City",
-    "dealer_url": "https://www.toyotaoflakecity.com/searchnew.aspx?yearrange=2026-2026&Make=Toyota&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=5",
-    "detail_url": "https://www.toyotaoflakecity.com/new-Seattle-2026-Toyota-RAV4-XSE-JTM6CRAV7TD019092",
-    "drivetrain": "AWD",
-    "exterior_color": "Midnight Black Metallic",
-    "interior_color": "Black/Blue Softex/Fabric Mixed Media Trim",
-    "model_code": "4530",
-    "msrp": 46259,
-    "packages": [
-      {
-        "name": "All-Weather Liner Package",
-        "price": 339
-      },
-      {
-        "name": "Connected Services Trial Offering: 2 addt'l yrs of Drive Connect & Remote Connect",
-        "price": 325
-      },
-      {
-        "name": "JBL\u00ae Premium Audio Package",
-        "price": 620
-      },
-      {
-        "name": "Mudguards",
-        "price": 160
-      },
-      {
-        "name": "Panoramic Moonroof Package",
-        "price": 700
-      },
-      {
-        "name": "Rear Cargo Lamps",
-        "price": 425
-      },
-      {
-        "name": "Weather Package",
-        "price": 375
-      },
-      {
-        "name": "XSE Driver Assist Package",
-        "price": 420
-      }
-    ],
-    "status": "In Stock",
-    "stock_number": "71606",
-    "total_packages_price": 3364,
-    "total_price": 46259,
-    "trim": "XSE",
-    "vin": "JTM6CRAV7TD019092",
     "year": "2026"
   },
   {
@@ -11341,7 +11057,7 @@
     "dealer_accessories": null,
     "dealer_accessories_price": null,
     "dealer_name": "Toyota of Puyallup",
-    "dealer_url": "https://www.toyotaofpuyallup.com/inventory/new/toyota/rav4?paymenttype=cash&years=2026&sorttype=priceltoh&instock=true&intransit=true&inproduction=true&page=4",
+    "dealer_url": "https://www.toyotaofpuyallup.com/inventory/new/toyota/rav4?paymenttype=cash&years=2026&sorttype=priceltoh&instock=true&intransit=true&inproduction=true&page=3",
     "detail_url": "https://www.toyotaofpuyallup.com/viewdetails/new/jtm6crav8tj015571/2026-toyota-rav4-sport-utility?type=cash",
     "drivetrain": "AWD",
     "exterior_color": "Meteor Shower with Midnight Black Metallic roof",
