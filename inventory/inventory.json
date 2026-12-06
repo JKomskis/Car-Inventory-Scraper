@@ -111,7 +111,7 @@
         "price": 339
       },
       {
-        "name": "JBL\u00ae Premium Audio Package",
+        "name": "JBL\u00ae Premium Audio",
         "price": 620
       },
       {
@@ -171,7 +171,7 @@
         "price": 320
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -295,7 +295,7 @@
         "price": 339
       },
       {
-        "name": "JBL\u00ae Premium Audio Package",
+        "name": "JBL\u00ae Premium Audio",
         "price": 620
       },
       {
@@ -321,7 +321,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/27/26",
+    "availability_date": "12/28/26",
     "base_price": 44895,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -365,7 +365,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/29/26",
+    "availability_date": "12/30/26",
     "base_price": 44895,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -427,7 +427,7 @@
     "msrp": 42345,
     "packages": [
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       }
     ],
@@ -499,7 +499,7 @@
     "msrp": 42345,
     "packages": [
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       }
     ],
@@ -540,7 +540,7 @@
     "dealer_accessories": null,
     "dealer_accessories_price": null,
     "dealer_name": "Toyota of Lake City",
-    "dealer_url": "https://www.toyotaoflakecity.com/searchnew.aspx?yearrange=2026-2026&Make=Toyota&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=4",
+    "dealer_url": "https://www.toyotaoflakecity.com/searchnew.aspx?yearrange=2026-2026&Make=Toyota&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=3",
     "detail_url": "https://www.toyotaoflakecity.com/new-Seattle-2026-Toyota-RAV4-XSE-2T36CRAV0TW48J948",
     "drivetrain": "AWD",
     "exterior_color": "Midnight Black Metallic",
@@ -553,7 +553,7 @@
         "price": 339
       },
       {
-        "name": "JBL\u00ae Premium Audio Package",
+        "name": "JBL\u00ae Premium Audio",
         "price": 620
       },
       {
@@ -650,7 +650,7 @@
         "price": 400
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -658,7 +658,7 @@
         "price": 375
       }
     ],
-    "status": "In Stock",
+    "status": "Sale Pending - In Stock",
     "stock_number": "T12501",
     "total_packages_price": 1824,
     "total_price": 39519,
@@ -668,30 +668,56 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/01/26 - 12/01/26",
-    "base_price": 37695,
-    "dealer_accessories": null,
+    "availability_date": null,
+    "base_price": 39945,
     "dealer_accessories_price": null,
     "dealer_name": "Toyota of Seattle",
     "dealer_url": "https://www.toyotaofseattle.com/inventory/new/toyota/rav4?paymenttype=cash&years=2026&sorttype=priceltoh&instock=true&intransit=true&inproduction=true&page=2",
     "detail_url": "https://www.toyotaofseattle.com/viewdetails/new/2t36crav1tw138405/2026-toyota-rav4-sport-utility?type=lease",
     "drivetrain": "AWD",
     "exterior_color": "Midnight Black Metallic",
-    "interior_color": "Black/Blue fabric",
+    "interior_color": "Black",
     "model_code": "4524",
     "msrp": 39945,
+    "packages": null,
+    "status": "In Stock",
+    "stock_number": "266458",
+    "total_packages_price": null,
+    "total_price": 39945,
+    "trim": "SE",
+    "vin": "2T36CRAV1TW138405",
+    "year": 2026
+  },
+  {
+    "adjustments": 200,
+    "availability_date": null,
+    "base_price": 37695,
+    "dealer_accessories": null,
+    "dealer_accessories_price": null,
+    "dealer_name": "Burien Toyota",
+    "dealer_url": "https://www.burientoyota.com/new-vehicles/?model=RAV4&yr=2026",
+    "detail_url": "https://www.burientoyota.com/vehicle/New/2026/Toyota/RAV4/2T36CRAV1TW139098/",
+    "drivetrain": "AWD",
+    "exterior_color": "Meteor Shower",
+    "interior_color": "Black/Blue fabric",
+    "model_code": "4524",
+    "msrp": 41403,
     "packages": [
       {
-        "name": "Alloy Wheel Locks: Black Chrome",
-        "price": 90
-      },
-      {
-        "name": "Cargo Liner",
-        "price": 140
+        "name": "All-Weather Liner Package",
+        "price": 339
       },
       {
         "name": "Convenience Package",
         "price": 400
+      },
+      {
+        "name": "Door Edge Guards",
+        "price": 165
+      },
+      {
+        "name": "Low Profile Cross Bars",
+        "price": 320
       },
       {
         "name": "Moonroof Package",
@@ -702,8 +728,16 @@
         "price": 160
       },
       {
+        "name": "Paint Protection Film: Hood, Fenders, Mirror Backs & Door Cups",
+        "price": 439
+      },
+      {
         "name": "Rear Bumper Protector",
         "price": 130
+      },
+      {
+        "name": "Rear Cargo Lamps",
+        "price": 425
       },
       {
         "name": "Toyota Multimedia Screen Protector",
@@ -714,13 +748,13 @@
         "price": 375
       }
     ],
-    "status": "In Stock",
-    "stock_number": "266458",
-    "total_packages_price": 2250,
-    "total_price": 39945,
+    "status": "Sale Pending - In Stock",
+    "stock_number": "51731",
+    "total_packages_price": 3708,
+    "total_price": 41603,
     "trim": "SE",
-    "vin": "2T36CRAV1TW138405",
-    "year": 2026
+    "vin": "2T36CRAV1TW139098",
+    "year": "2026"
   },
   {
     "adjustments": null,
@@ -746,7 +780,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/03/26-12/08/26",
+    "availability_date": "12/04/26-12/08/26",
     "base_price": 42835,
     "dealer_accessories_price": null,
     "dealer_name": "Marysville Toyota",
@@ -773,7 +807,7 @@
     "dealer_accessories": null,
     "dealer_accessories_price": null,
     "dealer_name": "Toyota of Lake City",
-    "dealer_url": "https://www.toyotaoflakecity.com/searchnew.aspx?yearrange=2026-2026&Make=Toyota&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=2",
+    "dealer_url": "https://www.toyotaoflakecity.com/searchnew.aspx?yearrange=2026-2026&Make=Toyota&ModelAndTrim=RAV4&st=Price+asc&pn=12",
     "detail_url": "https://www.toyotaoflakecity.com/new-Seattle-2026-Toyota-RAV4-SE-2T36CRAV1TW143667",
     "drivetrain": "AWD",
     "exterior_color": "Storm Cloud",
@@ -790,7 +824,7 @@
         "price": 400
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -883,7 +917,7 @@
         "price": 65
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -931,7 +965,7 @@
         "price": 199
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -971,7 +1005,7 @@
     "msrp": 42345,
     "packages": [
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       }
     ],
@@ -1011,7 +1045,7 @@
         "price": 320
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -1063,7 +1097,7 @@
         "price": 320
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -1207,7 +1241,7 @@
         "price": 400
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -1247,7 +1281,7 @@
         "price": 400
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -1279,7 +1313,7 @@
     "msrp": 42345,
     "packages": [
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       }
     ],
@@ -1311,7 +1345,7 @@
         "price": 65
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -1359,7 +1393,7 @@
         "price": 400
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -1399,7 +1433,7 @@
         "price": 339
       },
       {
-        "name": "JBL\u00ae Premium Audio Package",
+        "name": "JBL\u00ae Premium Audio",
         "price": 620
       },
       {
@@ -1499,7 +1533,7 @@
     "msrp": 42345,
     "packages": [
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       }
     ],
@@ -1531,7 +1565,7 @@
         "price": 330
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -1556,64 +1590,8 @@
     "year": 2026
   },
   {
-    "adjustments": 200,
-    "availability_date": "12/30/26",
-    "base_price": 37695,
-    "dealer_accessories": null,
-    "dealer_accessories_price": null,
-    "dealer_name": "Burien Toyota",
-    "dealer_url": "https://www.burientoyota.com/new-vehicles/?model=RAV4&yr=2026",
-    "detail_url": "https://www.burientoyota.com/vehicle/New/2026/Toyota/RAV4/2T36CRAV2TW148893/",
-    "drivetrain": "AWD",
-    "exterior_color": "Ice Cap",
-    "interior_color": "Black/Blue fabric",
-    "model_code": "4524",
-    "msrp": 40763,
-    "packages": [
-      {
-        "name": "All-Weather Liner Package",
-        "price": 339
-      },
-      {
-        "name": "Convenience Package",
-        "price": 400
-      },
-      {
-        "name": "Door Sill Protectors",
-        "price": 199
-      },
-      {
-        "name": "Low Profile Cross Bars",
-        "price": 320
-      },
-      {
-        "name": "Moonroof Package",
-        "price": 850
-      },
-      {
-        "name": "Mudguards",
-        "price": 160
-      },
-      {
-        "name": "Rear Cargo Lamps",
-        "price": 425
-      },
-      {
-        "name": "Weather Package",
-        "price": 375
-      }
-    ],
-    "status": "In Transit",
-    "stock_number": "51837",
-    "total_packages_price": 3068,
-    "total_price": 40963,
-    "trim": "SE",
-    "vin": "2T36CRAV2TW148893",
-    "year": "2026"
-  },
-  {
     "adjustments": null,
-    "availability_date": "12/29/26",
+    "availability_date": "12/28/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -1635,7 +1613,7 @@
         "price": 400
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -1693,7 +1671,7 @@
   },
   {
     "adjustments": 200,
-    "availability_date": "12/27/26",
+    "availability_date": "12/26/26",
     "base_price": 39095,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -1751,7 +1729,7 @@
     "msrp": 42345,
     "packages": [
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       }
     ],
@@ -1779,7 +1757,7 @@
     "msrp": 42930,
     "packages": [
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -1823,7 +1801,7 @@
         "price": 400
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -1875,7 +1853,7 @@
         "price": 400
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -1919,7 +1897,7 @@
         "price": 400
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -1936,36 +1914,8 @@
     "year": 2026
   },
   {
-    "adjustments": null,
-    "availability_date": null,
-    "base_price": 34895,
-    "dealer_accessories": null,
-    "dealer_accessories_price": null,
-    "dealer_name": "Toyota of Lake City",
-    "dealer_url": "https://www.toyotaoflakecity.com/searchnew.aspx?yearrange=2026-2026&Make=Toyota&ModelAndTrim=RAV4&st=Price+asc&pn=12",
-    "detail_url": "https://www.toyotaoflakecity.com/new-Seattle-2026-Toyota-RAV4-LE-2T36CRAV4TC055682",
-    "drivetrain": "AWD",
-    "exterior_color": "Midnight Black Metallic",
-    "interior_color": "Black Fabric",
-    "model_code": "4435",
-    "msrp": 35234,
-    "packages": [
-      {
-        "name": "All-Weather Liner Package",
-        "price": 339
-      }
-    ],
-    "status": "In Stock",
-    "stock_number": "71163",
-    "total_packages_price": 339,
-    "total_price": 35234,
-    "trim": "LE",
-    "vin": "2T36CRAV4TC055682",
-    "year": "2026"
-  },
-  {
     "adjustments": 200,
-    "availability_date": "12/15/26",
+    "availability_date": "12/12/26",
     "base_price": 34895,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -2037,7 +1987,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/15/26 - 12/25/26",
+    "availability_date": "12/14/26 - 12/25/26",
     "base_price": 34895,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -2142,7 +2092,7 @@
     "dealer_accessories": null,
     "dealer_accessories_price": null,
     "dealer_name": "Swickard Toyota",
-    "dealer_url": "https://www.swickardtoyota.com/searchnew.aspx?yearrange=2026-2026&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=2",
+    "dealer_url": "https://www.swickardtoyota.com/searchnew.aspx?yearrange=2026-2026&ModelAndTrim=RAV4&st=Price+asc&pn=12",
     "detail_url": "https://www.swickardtoyota.com/new-Edmonds-2026-Toyota-RAV4+Limited-+-2T36CRAV4TW135577",
     "drivetrain": "AWD",
     "exterior_color": "Midnight Black Metallic",
@@ -2215,7 +2165,7 @@
         "price": 400
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -2343,7 +2293,7 @@
         "price": 400
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -2387,7 +2337,7 @@
         "price": 330
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -2483,7 +2433,7 @@
     "msrp": 42345,
     "packages": [
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       }
     ],
@@ -2599,7 +2549,7 @@
         "price": 320
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -2629,7 +2579,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/19/26 - 01/06/27",
+    "availability_date": "12/19/26 - 01/05/27",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -2663,7 +2613,7 @@
         "price": 320
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -2741,7 +2691,7 @@
   },
   {
     "adjustments": 200,
-    "availability_date": "01/09/27",
+    "availability_date": "01/04/27",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -2763,7 +2713,7 @@
         "price": 400
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -2991,7 +2941,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/09/26 - 12/16/26",
+    "availability_date": "12/11/26 - 12/15/26",
     "base_price": 34895,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -3043,7 +2993,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/26/26",
+    "availability_date": "12/25/26",
     "base_price": 34895,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -3093,7 +3043,7 @@
         "price": 400
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -3111,7 +3061,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/07/26-12/13/26",
+    "availability_date": "12/07/26-12/10/26",
     "base_price": 40244,
     "dealer_accessories_price": null,
     "dealer_name": "Marysville Toyota",
@@ -3130,28 +3080,6 @@
     "trim": "SE",
     "vin": "2T36CRAV5TW137581",
     "year": "2026"
-  },
-  {
-    "adjustments": null,
-    "availability_date": null,
-    "base_price": 42995,
-    "dealer_accessories_price": null,
-    "dealer_name": "Toyota of Seattle",
-    "dealer_url": "https://www.toyotaofseattle.com/inventory/new/toyota/rav4?paymenttype=cash&years=2026&sorttype=priceltoh&instock=true&intransit=true&inproduction=true&page=3",
-    "detail_url": "https://www.toyotaofseattle.com/viewdetails/new/2t36crav5tw139105/2026-toyota-rav4-sport-utility?type=lease",
-    "drivetrain": "AWD",
-    "exterior_color": "Urban Rock",
-    "interior_color": "Black",
-    "model_code": "4437",
-    "msrp": 42995,
-    "packages": null,
-    "status": "In Stock",
-    "stock_number": "266452",
-    "total_packages_price": null,
-    "total_price": 42995,
-    "trim": "Woodland",
-    "vin": "2T36CRAV5TW139105",
-    "year": 2026
   },
   {
     "adjustments": 699,
@@ -3173,7 +3101,7 @@
         "price": 65
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       }
     ],
@@ -3187,7 +3115,7 @@
   },
   {
     "adjustments": -604,
-    "availability_date": "12/03/26-12/08/26",
+    "availability_date": "12/04/26-12/08/26",
     "base_price": 40244,
     "dealer_accessories_price": null,
     "dealer_name": "Marysville Toyota",
@@ -3209,7 +3137,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/07/26-12/13/26",
+    "availability_date": "12/07/26-12/11/26",
     "base_price": 39819,
     "dealer_accessories_price": null,
     "dealer_name": "Marysville Toyota",
@@ -3227,46 +3155,6 @@
     "total_price": 39819,
     "trim": "SE",
     "vin": "2T36CRAV5TW143056",
-    "year": "2026"
-  },
-  {
-    "adjustments": 200,
-    "availability_date": "12/18/26",
-    "base_price": 37695,
-    "dealer_accessories": null,
-    "dealer_accessories_price": null,
-    "dealer_name": "Burien Toyota",
-    "dealer_url": "https://www.burientoyota.com/new-vehicles/?model=RAV4&yr=2026",
-    "detail_url": "https://www.burientoyota.com/vehicle/New/2026/Toyota/RAV4/2T36CRAV5TW143607/",
-    "drivetrain": "AWD",
-    "exterior_color": "Ice Cap",
-    "interior_color": "Black/Blue fabric",
-    "model_code": "4524",
-    "msrp": 39659,
-    "packages": [
-      {
-        "name": "All-Weather Liner Package",
-        "price": 339
-      },
-      {
-        "name": "Convenience Package",
-        "price": 400
-      },
-      {
-        "name": "Moonroof Package",
-        "price": 850
-      },
-      {
-        "name": "Weather Package",
-        "price": 375
-      }
-    ],
-    "status": "Sale Pending - In Transit",
-    "stock_number": "51790",
-    "total_packages_price": 1964,
-    "total_price": 39859,
-    "trim": "SE",
-    "vin": "2T36CRAV5TW143607",
     "year": "2026"
   },
   {
@@ -3407,7 +3295,7 @@
     "msrp": 42345,
     "packages": [
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       }
     ],
@@ -3443,7 +3331,7 @@
         "price": 400
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -3483,7 +3371,7 @@
         "price": 400
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -3510,7 +3398,7 @@
     "dealer_accessories": null,
     "dealer_accessories_price": null,
     "dealer_name": "Toyota of Lake City",
-    "dealer_url": "https://www.toyotaoflakecity.com/searchnew.aspx?yearrange=2026-2026&Make=Toyota&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=3",
+    "dealer_url": "https://www.toyotaoflakecity.com/searchnew.aspx?yearrange=2026-2026&Make=Toyota&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=2",
     "detail_url": "https://www.toyotaoflakecity.com/new-Seattle-2026-Toyota-RAV4-SE-2T36CRAV5TW147429",
     "drivetrain": "AWD",
     "exterior_color": "Meteor Shower",
@@ -3531,7 +3419,7 @@
         "price": 320
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -3607,7 +3495,7 @@
         "price": 400
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -3651,7 +3539,7 @@
         "price": 339
       },
       {
-        "name": "JBL\u00ae Premium Audio Package",
+        "name": "JBL\u00ae Premium Audio",
         "price": 620
       },
       {
@@ -3681,7 +3569,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/17/26 - 12/29/26",
+    "availability_date": "12/16/26 - 12/29/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -3707,7 +3595,7 @@
         "price": 320
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -3765,7 +3653,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/17/26 - 12/28/26",
+    "availability_date": "12/16/26 - 12/28/26",
     "base_price": 41495,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -3791,7 +3679,7 @@
         "price": 199
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -3983,63 +3871,21 @@
   },
   {
     "adjustments": null,
-    "availability_date": "11/30/26 - 11/30/26",
-    "base_price": 37695,
-    "dealer_accessories": null,
+    "availability_date": null,
+    "base_price": 40998,
     "dealer_accessories_price": null,
     "dealer_name": "Toyota of Seattle",
     "dealer_url": "https://www.toyotaofseattle.com/inventory/new/toyota/rav4?paymenttype=cash&years=2026&sorttype=priceltoh&instock=true&intransit=true&inproduction=true&page=3",
     "detail_url": "https://www.toyotaofseattle.com/viewdetails/new/2t36crav6tw138142/2026-toyota-rav4-sport-utility?type=lease",
     "drivetrain": "AWD",
-    "exterior_color": "Meteor Shower",
-    "interior_color": "Black/Blue fabric",
+    "exterior_color": "Meteor",
+    "interior_color": "Black",
     "model_code": "4524",
     "msrp": 40998,
-    "packages": [
-      {
-        "name": "All-Weather Liner Package",
-        "price": 339
-      },
-      {
-        "name": "Convenience Package",
-        "price": 400
-      },
-      {
-        "name": "Door Sill Protectors",
-        "price": 199
-      },
-      {
-        "name": "Low Profile Cross Bars",
-        "price": 320
-      },
-      {
-        "name": "Moonroof Package",
-        "price": 850
-      },
-      {
-        "name": "Mudguards",
-        "price": 160
-      },
-      {
-        "name": "Rear Bumper Protector",
-        "price": 130
-      },
-      {
-        "name": "Rear Cargo Lamps",
-        "price": 425
-      },
-      {
-        "name": "Toyota Multimedia Screen Protector",
-        "price": 105
-      },
-      {
-        "name": "Weather Package",
-        "price": 375
-      }
-    ],
+    "packages": null,
     "status": "In Stock",
     "stock_number": "266460",
-    "total_packages_price": 3303,
+    "total_packages_price": null,
     "total_price": 40998,
     "trim": "SE",
     "vin": "2T36CRAV6TW138142",
@@ -4069,7 +3915,7 @@
         "price": 400
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -4095,28 +3941,6 @@
     "total_price": 40349,
     "trim": "SE",
     "vin": "2T36CRAV6TW138562",
-    "year": 2026
-  },
-  {
-    "adjustments": null,
-    "availability_date": null,
-    "base_price": 43464,
-    "dealer_accessories_price": null,
-    "dealer_name": "Toyota of Seattle",
-    "dealer_url": "https://www.toyotaofseattle.com/inventory/new/toyota/rav4?paymenttype=cash&years=2026&sorttype=priceltoh&instock=true&intransit=true&inproduction=true&page=4",
-    "detail_url": "https://www.toyotaofseattle.com/viewdetails/new/2t36crav6tw138884/2026-toyota-rav4-sport-utility?type=lease",
-    "drivetrain": "AWD",
-    "exterior_color": "Lue",
-    "interior_color": null,
-    "model_code": "4437",
-    "msrp": 43464,
-    "packages": null,
-    "status": "In Stock",
-    "stock_number": "266451",
-    "total_packages_price": null,
-    "total_price": 43464,
-    "trim": "Woodland",
-    "vin": "2T36CRAV6TW138884",
     "year": 2026
   },
   {
@@ -4153,7 +3977,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/4/2026",
+    "availability_date": "12/6/2026",
     "base_price": 42895,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -4171,7 +3995,7 @@
         "price": 199
       },
       {
-        "name": "JBL\u00ae Premium Audio Package",
+        "name": "JBL\u00ae Premium Audio",
         "price": 620
       },
       {
@@ -4249,7 +4073,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/13/26",
+    "availability_date": "12/9/2026",
     "base_price": 41495,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -4271,7 +4095,7 @@
         "price": 165
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -4323,7 +4147,7 @@
         "price": 199
       },
       {
-        "name": "JBL\u00ae Premium Audio Package",
+        "name": "JBL\u00ae Premium Audio",
         "price": 620
       },
       {
@@ -4353,7 +4177,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "1/11/2027",
+    "availability_date": "1/8/2027",
     "base_price": 44895,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -4443,7 +4267,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/12/26",
+    "availability_date": "12/10/26",
     "base_price": 39095,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -4471,28 +4295,6 @@
     "total_price": 39809,
     "trim": "XLE Premium",
     "vin": "2T36CRAV7TC057314",
-    "year": "2026"
-  },
-  {
-    "adjustments": null,
-    "availability_date": "12/07/26-12/13/26",
-    "base_price": 35483,
-    "dealer_accessories_price": null,
-    "dealer_name": "Marysville Toyota",
-    "dealer_url": "https://www.marysvilletoyota.com/new-vehicles/rav4/?_dFR%5Bmake%5D%5B0%5D=Toyota&_dFR%5Bmodel_slug%5D%5B0%5D=RAV4&_dFR%5Bmodel_slug%5D%5B1%5D=RAV4%2520Hybrid&_dFR%5Btype%5D%5B0%5D=New&_dFR%5Byear%5D%5B0%5D=2026",
-    "detail_url": "https://www.marysvilletoyota.com/inventory/new-2026-toyota-rav4-le-awd-hybrid-awd-2t36crav7tc057667/",
-    "drivetrain": "AWD",
-    "exterior_color": "Ice Cap",
-    "interior_color": "Black fabric",
-    "model_code": "4435",
-    "msrp": 35483,
-    "packages": null,
-    "status": "In Transit",
-    "stock_number": "T1431",
-    "total_packages_price": null,
-    "total_price": 35483,
-    "trim": "LE",
-    "vin": "2T36CRAV7TC057667",
     "year": "2026"
   },
   {
@@ -4529,39 +4331,21 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/01/26 - 12/01/26",
-    "base_price": 37695,
-    "dealer_accessories": null,
+    "availability_date": null,
+    "base_price": 38994,
     "dealer_accessories_price": null,
     "dealer_name": "Toyota of Seattle",
     "dealer_url": "https://www.toyotaofseattle.com/inventory/New/Toyota/RAV4?paymenttype=cash&years=2026&sorttype=priceltoh",
     "detail_url": "https://www.toyotaofseattle.com/viewdetails/new/2t36crav7tw138246/2026-toyota-rav4-sport-utility?type=lease",
     "drivetrain": "AWD",
     "exterior_color": "Midnight Black Metallic",
-    "interior_color": "Black/Blue fabric",
+    "interior_color": "Black",
     "model_code": "4524",
     "msrp": 38994,
-    "packages": [
-      {
-        "name": "All-Weather Liner Package",
-        "price": 339
-      },
-      {
-        "name": "Mudguards",
-        "price": 160
-      },
-      {
-        "name": "Rear Cargo Lamps",
-        "price": 425
-      },
-      {
-        "name": "Weather Package",
-        "price": 375
-      }
-    ],
+    "packages": null,
     "status": "In Stock",
     "stock_number": "266459",
-    "total_packages_price": 1299,
+    "total_packages_price": null,
     "total_price": 38994,
     "trim": "SE",
     "vin": "2T36CRAV7TW138246",
@@ -4603,7 +4387,7 @@
         "price": 320
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -4633,7 +4417,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/03/26 - 12/07/26",
+    "availability_date": "12/04/26 - 12/07/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -4663,7 +4447,7 @@
         "price": 320
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -4743,7 +4527,7 @@
     "msrp": 42345,
     "packages": [
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       }
     ],
@@ -4757,7 +4541,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/12/26",
+    "availability_date": "12/9/2026",
     "base_price": 44895,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -4793,7 +4577,7 @@
   },
   {
     "adjustments": 200,
-    "availability_date": "12/14/26",
+    "availability_date": "12/12/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -4957,7 +4741,7 @@
   },
   {
     "adjustments": 200,
-    "availability_date": "01/12/27",
+    "availability_date": null,
     "base_price": 42895,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -4979,7 +4763,7 @@
         "price": 199
       },
       {
-        "name": "JBL\u00ae Premium Audio Package",
+        "name": "JBL\u00ae Premium Audio",
         "price": 620
       },
       {
@@ -5080,28 +4864,6 @@
     "year": "2026"
   },
   {
-    "adjustments": null,
-    "availability_date": null,
-    "base_price": 46484,
-    "dealer_accessories_price": null,
-    "dealer_name": "Marysville Toyota",
-    "dealer_url": "https://www.marysvilletoyota.com/new-vehicles/rav4/?_dFR%5Bmake%5D%5B0%5D=Toyota&_dFR%5Bmodel_slug%5D%5B0%5D=RAV4&_dFR%5Bmodel_slug%5D%5B1%5D=RAV4%2520Hybrid&_dFR%5Btype%5D%5B0%5D=New&_dFR%5Byear%5D%5B0%5D=2026",
-    "detail_url": "https://www.marysvilletoyota.com/inventory/new-2026-toyota-rav4-xse-awd-4d-sport-utility-2t36crav8tw130463/",
-    "drivetrain": "AWD",
-    "exterior_color": "Wind Chill Pearl w/Black Roof",
-    "interior_color": "Black",
-    "model_code": "4530",
-    "msrp": 46484,
-    "packages": null,
-    "status": "In Stock",
-    "stock_number": "T1357",
-    "total_packages_price": null,
-    "total_price": 46484,
-    "trim": "XSE",
-    "vin": "2T36CRAV8TW130463",
-    "year": "2026"
-  },
-  {
     "adjustments": 200,
     "availability_date": "12/09/26",
     "base_price": 41495,
@@ -5153,7 +4915,7 @@
         "price": 400
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -5189,7 +4951,7 @@
         "price": 339
       },
       {
-        "name": "JBL\u00ae Premium Audio Package",
+        "name": "JBL\u00ae Premium Audio",
         "price": 620
       },
       {
@@ -5241,7 +5003,7 @@
     "msrp": 42345,
     "packages": [
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       }
     ],
@@ -5339,7 +5101,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/12/26",
+    "availability_date": "12/9/2026",
     "base_price": 41495,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -5369,7 +5131,7 @@
         "price": 395
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -5413,7 +5175,7 @@
         "price": 400
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -5507,7 +5269,7 @@
         "price": 65
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -5569,7 +5331,7 @@
         "price": 65
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -5613,7 +5375,7 @@
         "price": 330
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -5717,7 +5479,7 @@
         "price": 400
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -5834,28 +5596,6 @@
     "year": 2026
   },
   {
-    "adjustments": null,
-    "availability_date": null,
-    "base_price": 45509,
-    "dealer_accessories_price": null,
-    "dealer_name": "Marysville Toyota",
-    "dealer_url": "https://www.marysvilletoyota.com/new-vehicles/rav4/?_dFR%5Bmake%5D%5B0%5D=Toyota&_dFR%5Bmodel_slug%5D%5B0%5D=RAV4&_dFR%5Bmodel_slug%5D%5B1%5D=RAV4%2520Hybrid&_dFR%5Btype%5D%5B0%5D=New&_dFR%5Byear%5D%5B0%5D=2026",
-    "detail_url": "https://www.marysvilletoyota.com/inventory/new-2026-toyota-rav4-xse-awd-4d-sport-utility-2t36crav9tw127510/",
-    "drivetrain": "AWD",
-    "exterior_color": "Midnight Black Metallic",
-    "interior_color": "Black",
-    "model_code": "4530",
-    "msrp": 45509,
-    "packages": null,
-    "status": "In Stock",
-    "stock_number": "T1348",
-    "total_packages_price": null,
-    "total_price": 45509,
-    "trim": "XSE",
-    "vin": "2T36CRAV9TW127510",
-    "year": "2026"
-  },
-  {
     "adjustments": 200,
     "availability_date": null,
     "base_price": 37695,
@@ -5935,7 +5675,7 @@
         "price": 400
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -6246,7 +5986,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/16/26-12/29/26",
+    "availability_date": "12/17/26-12/29/26",
     "base_price": 46083,
     "dealer_accessories_price": null,
     "dealer_name": "Marysville Toyota",
@@ -6290,7 +6030,7 @@
         "price": 400
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -6342,7 +6082,7 @@
         "price": 320
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -6360,12 +6100,12 @@
   },
   {
     "adjustments": 200,
-    "availability_date": "01/07/27",
+    "availability_date": "01/03/27",
     "base_price": 44895,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
     "dealer_name": "Swickard Toyota",
-    "dealer_url": "https://www.swickardtoyota.com/searchnew.aspx?yearrange=2026-2026&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=4",
+    "dealer_url": "https://www.swickardtoyota.com/searchnew.aspx?yearrange=2026-2026&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=3",
     "detail_url": "https://www.swickardtoyota.com/new-Edmonds-2026-Toyota-RAV4+Limited-+-2T36CRAV9TW151550",
     "drivetrain": null,
     "exterior_color": "Meteor Shower",
@@ -6407,6 +6147,34 @@
     "year": "2026"
   },
   {
+    "adjustments": 400,
+    "availability_date": "1/7/2027",
+    "base_price": 41495,
+    "dealer_accessories": null,
+    "dealer_accessories_price": null,
+    "dealer_name": "Toyota of Puyallup",
+    "dealer_url": "https://www.toyotaofpuyallup.com/inventory/new/toyota/rav4?paymenttype=cash&years=2026&sorttype=priceltoh&instock=true&intransit=true&inproduction=true&page=3",
+    "detail_url": "https://www.toyotaofpuyallup.com/viewdetails/new/2t36crav9tw152004/2026-toyota-rav4-sport-utility?type=cash",
+    "drivetrain": "AWD",
+    "exterior_color": "Storm Cloud",
+    "interior_color": "Mineral SofTex trim",
+    "model_code": "4437",
+    "msrp": 42345,
+    "packages": [
+      {
+        "name": "Moonroof",
+        "price": 850
+      }
+    ],
+    "status": "Sale Pending - In Transit",
+    "stock_number": "7470",
+    "total_packages_price": 850,
+    "total_price": 42745,
+    "trim": "Woodland",
+    "vin": "2T36CRAV9TW152004",
+    "year": 2026
+  },
+  {
     "adjustments": null,
     "availability_date": "01/10/27",
     "base_price": 41495,
@@ -6426,7 +6194,7 @@
         "price": 65
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -6444,7 +6212,7 @@
   },
   {
     "adjustments": 200,
-    "availability_date": "12/20/26",
+    "availability_date": "12/13/26",
     "base_price": 34895,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -6483,74 +6251,6 @@
     "year": "2026"
   },
   {
-    "adjustments": 200,
-    "availability_date": null,
-    "base_price": 42895,
-    "dealer_accessories": null,
-    "dealer_accessories_price": null,
-    "dealer_name": "Swickard Toyota",
-    "dealer_url": "https://www.swickardtoyota.com/searchnew.aspx?yearrange=2026-2026&ModelAndTrim=RAV4&st=Price+asc&pn=12",
-    "detail_url": "https://www.swickardtoyota.com/new-Edmonds-2026-Toyota-RAV4+XSE-+-2T36CRAVXTW129167",
-    "drivetrain": null,
-    "exterior_color": "Midnight Black Metallic",
-    "interior_color": "Black/Blue Softex/Fabric Mixed Media Trim",
-    "model_code": "4530",
-    "msrp": 46769,
-    "packages": [
-      {
-        "name": "All-Weather Liner Package",
-        "price": 339
-      },
-      {
-        "name": "Alloy Wheel Locks: Black Chrome",
-        "price": 90
-      },
-      {
-        "name": "Body Side Moldings",
-        "price": 260
-      },
-      {
-        "name": "Door Edge Guards",
-        "price": 165
-      },
-      {
-        "name": "JBL\u00ae Premium Audio Package",
-        "price": 620
-      },
-      {
-        "name": "Low Profile Cross Bars",
-        "price": 320
-      },
-      {
-        "name": "Mudguards",
-        "price": 160
-      },
-      {
-        "name": "Panoramic Moonroof Package",
-        "price": 700
-      },
-      {
-        "name": "Rear Cargo Lamps",
-        "price": 425
-      },
-      {
-        "name": "Weather Package",
-        "price": 375
-      },
-      {
-        "name": "XSE Driver Assist Package",
-        "price": 420
-      }
-    ],
-    "status": "In Stock",
-    "stock_number": "W129167D",
-    "total_packages_price": 3874,
-    "total_price": 46969,
-    "trim": "XSE",
-    "vin": "2T36CRAVXTW129167",
-    "year": "2026"
-  },
-  {
     "adjustments": null,
     "availability_date": null,
     "base_price": 45349,
@@ -6573,8 +6273,52 @@
     "year": "2026"
   },
   {
+    "adjustments": null,
+    "availability_date": null,
+    "base_price": 38269,
+    "dealer_accessories_price": null,
+    "dealer_name": "Marysville Toyota",
+    "dealer_url": "https://www.marysvilletoyota.com/new-vehicles/rav4/?_dFR%5Bmake%5D%5B0%5D=Toyota&_dFR%5Bmodel_slug%5D%5B0%5D=RAV4&_dFR%5Bmodel_slug%5D%5B1%5D=RAV4%2520Hybrid&_dFR%5Btype%5D%5B0%5D=New&_dFR%5Byear%5D%5B0%5D=2026",
+    "detail_url": "https://www.marysvilletoyota.com/inventory/new-2026-toyota-rav4-se-awd-hybrid-awd-2t36cravxtw134157/",
+    "drivetrain": "AWD",
+    "exterior_color": "Storm Cloud",
+    "interior_color": "Black/Blue fabric",
+    "model_code": "4524",
+    "msrp": 38269,
+    "packages": null,
+    "status": "In Stock",
+    "stock_number": "T1445",
+    "total_packages_price": null,
+    "total_price": 38269,
+    "trim": "SE",
+    "vin": "2T36CRAVXTW134157",
+    "year": "2026"
+  },
+  {
+    "adjustments": null,
+    "availability_date": null,
+    "base_price": 38269,
+    "dealer_accessories_price": null,
+    "dealer_name": "Marysville Toyota",
+    "dealer_url": "https://www.marysvilletoyota.com/new-vehicles/rav4/?_dFR%5Bmake%5D%5B0%5D=Toyota&_dFR%5Bmodel_slug%5D%5B0%5D=RAV4&_dFR%5Bmodel_slug%5D%5B1%5D=RAV4%2520Hybrid&_dFR%5Btype%5D%5B0%5D=New&_dFR%5Byear%5D%5B0%5D=2026",
+    "detail_url": "https://www.marysvilletoyota.com/inventory/new-2026-toyota-rav4-se-awd-hybrid-awd-2t36cravxtw134157/",
+    "drivetrain": "AWD",
+    "exterior_color": "Storm Cloud",
+    "interior_color": "Black/Blue fabric",
+    "model_code": "4524",
+    "msrp": 38269,
+    "packages": null,
+    "status": "In Stock",
+    "stock_number": "T1445",
+    "total_packages_price": null,
+    "total_price": 38269,
+    "trim": "SE",
+    "vin": "2T36CRAVXTW134157",
+    "year": "2026"
+  },
+  {
     "adjustments": 200,
-    "availability_date": "12/12/26",
+    "availability_date": "12/11/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -6666,7 +6410,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/4/2026",
+    "availability_date": "12/6/2026",
     "base_price": 41495,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -6680,7 +6424,7 @@
     "msrp": 42345,
     "packages": [
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       }
     ],
@@ -6698,7 +6442,7 @@
     "base_price": 43424,
     "dealer_accessories_price": null,
     "dealer_name": "Toyota of Seattle",
-    "dealer_url": "https://www.toyotaofseattle.com/inventory/new/toyota/rav4?paymenttype=cash&years=2026&sorttype=priceltoh&instock=true&intransit=true&inproduction=true&page=4",
+    "dealer_url": "https://www.toyotaofseattle.com/inventory/new/toyota/rav4?paymenttype=cash&years=2026&sorttype=priceltoh&instock=true&intransit=true&inproduction=true&page=3",
     "detail_url": "https://www.toyotaofseattle.com/viewdetails/new/2t36cravxtw141125/2026-toyota-rav4-sport-utility?type=lease",
     "drivetrain": "AWD",
     "exterior_color": "Everest",
@@ -6738,7 +6482,7 @@
         "price": 400
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -6761,7 +6505,7 @@
     "dealer_accessories": null,
     "dealer_accessories_price": null,
     "dealer_name": "Swickard Toyota",
-    "dealer_url": "https://www.swickardtoyota.com/searchnew.aspx?yearrange=2026-2026&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=4",
+    "dealer_url": "https://www.swickardtoyota.com/searchnew.aspx?yearrange=2026-2026&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=3",
     "detail_url": "https://www.swickardtoyota.com/new-Edmonds-2026-Toyota-RAV4+XSE-+-2T36CRAVXTW143313",
     "drivetrain": null,
     "exterior_color": "Midnight Black Metallic",
@@ -6846,7 +6590,7 @@
         "price": 199
       },
       {
-        "name": "JBL\u00ae Premium Audio Package",
+        "name": "JBL\u00ae Premium Audio",
         "price": 620
       },
       {
@@ -7027,7 +6771,7 @@
         "price": 320
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -7053,7 +6797,7 @@
   },
   {
     "adjustments": 200,
-    "availability_date": "12/30/26",
+    "availability_date": "12/28/26",
     "base_price": 41495,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -7071,7 +6815,7 @@
         "price": 65
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -7093,7 +6837,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/17/26 - 12/28/26",
+    "availability_date": "12/16/26 - 12/28/26",
     "base_price": 42895,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -7127,7 +6871,7 @@
         "price": 330
       },
       {
-        "name": "JBL\u00ae Premium Audio Package",
+        "name": "JBL\u00ae Premium Audio",
         "price": 620
       },
       {
@@ -7169,7 +6913,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/29/26",
+    "availability_date": "12/28/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -7202,34 +6946,6 @@
     "trim": "SE",
     "vin": "2T36CRAVXTW150472",
     "year": "2026"
-  },
-  {
-    "adjustments": 400,
-    "availability_date": "1/11/2027",
-    "base_price": 41495,
-    "dealer_accessories": null,
-    "dealer_accessories_price": null,
-    "dealer_name": "Toyota of Puyallup",
-    "dealer_url": "https://www.toyotaofpuyallup.com/inventory/new/toyota/rav4?paymenttype=cash&years=2026&sorttype=priceltoh&instock=true&intransit=true&inproduction=true&page=3",
-    "detail_url": "https://www.toyotaofpuyallup.com/viewdetails/new/2t36cravxtw48g613/2026-toyota-rav4-sport-utility?type=cash",
-    "drivetrain": "AWD",
-    "exterior_color": "Storm Cloud",
-    "interior_color": "Mineral SofTex trim",
-    "model_code": "4437",
-    "msrp": 42345,
-    "packages": [
-      {
-        "name": "Moonroof Package",
-        "price": 850
-      }
-    ],
-    "status": "Sale Pending - In Production",
-    "stock_number": "TW48G613",
-    "total_packages_price": 850,
-    "total_price": 42745,
-    "trim": "Woodland",
-    "vin": "2T36CRAVXTW48G613",
-    "year": 2026
   },
   {
     "adjustments": 200,
@@ -7289,7 +7005,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/17/26 - 12/28/26",
+    "availability_date": "12/16/26 - 12/28/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -7399,7 +7115,7 @@
         "price": 375
       }
     ],
-    "status": "In Stock",
+    "status": "Sale Pending - In Stock",
     "stock_number": "T12559",
     "total_packages_price": 714,
     "total_price": 38409,
@@ -7409,7 +7125,7 @@
   },
   {
     "adjustments": 200,
-    "availability_date": "01/08/27",
+    "availability_date": "01/03/27",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -7444,7 +7160,7 @@
       }
     ],
     "status": "In Transit",
-    "stock_number": "",
+    "stock_number": "51853",
     "total_packages_price": 1774,
     "total_price": 39669,
     "trim": "XLE Premium",
@@ -7631,7 +7347,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/03/26 - 12/03/26",
+    "availability_date": "12/04/26 - 12/04/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -7667,7 +7383,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/12/26",
+    "availability_date": "12/9/2026",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -7833,7 +7549,7 @@
         "price": 400
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -7966,50 +7682,6 @@
     "year": "2026"
   },
   {
-    "adjustments": 200,
-    "availability_date": "01/10/27",
-    "base_price": 37695,
-    "dealer_accessories": null,
-    "dealer_accessories_price": null,
-    "dealer_name": "Burien Toyota",
-    "dealer_url": "https://www.burientoyota.com/new-vehicles/?model=RAV4&yr=2026",
-    "detail_url": "https://www.burientoyota.com/vehicle/New/2026/Toyota/RAV4/2T36DRBV8TW48I288/",
-    "drivetrain": "FWD",
-    "exterior_color": "Wind Chill Pearl",
-    "interior_color": "Black SofTex trim",
-    "model_code": "4527",
-    "msrp": 39469,
-    "packages": [
-      {
-        "name": "All-Weather Liner Package",
-        "price": 339
-      },
-      {
-        "name": "Mudguards",
-        "price": 160
-      },
-      {
-        "name": "Premium Paint",
-        "price": 475
-      },
-      {
-        "name": "Rear Cargo Lamps",
-        "price": 425
-      },
-      {
-        "name": "Weather Package",
-        "price": 375
-      }
-    ],
-    "status": "In Production",
-    "stock_number": "",
-    "total_packages_price": 1774,
-    "total_price": 39669,
-    "trim": "XLE Premium",
-    "vin": "2T36DRBV8TW48I288",
-    "year": "2026"
-  },
-  {
     "adjustments": null,
     "availability_date": null,
     "base_price": 37695,
@@ -8086,6 +7758,50 @@
     "year": "2026"
   },
   {
+    "adjustments": 200,
+    "availability_date": "12/09/26",
+    "base_price": 36295,
+    "dealer_accessories": null,
+    "dealer_accessories_price": null,
+    "dealer_name": "Burien Toyota",
+    "dealer_url": "https://www.burientoyota.com/new-vehicles/?model=RAV4&yr=2026",
+    "detail_url": "https://www.burientoyota.com/vehicle/New/2026/Toyota/RAV4/2T36DRBV9TW039150/",
+    "drivetrain": "FWD",
+    "exterior_color": "Midnight Black Metallic",
+    "interior_color": "Black/Blue fabric",
+    "model_code": "4523",
+    "msrp": 38419,
+    "packages": [
+      {
+        "name": "All-Weather Liner Package",
+        "price": 339
+      },
+      {
+        "name": "Convenience Package",
+        "price": 400
+      },
+      {
+        "name": "Moonroof Package",
+        "price": 850
+      },
+      {
+        "name": "Mudguards",
+        "price": 160
+      },
+      {
+        "name": "Weather Package",
+        "price": 375
+      }
+    ],
+    "status": "Sale Pending - In Transit",
+    "stock_number": "51769",
+    "total_packages_price": 2124,
+    "total_price": 38619,
+    "trim": "SE",
+    "vin": "2T36DRBV9TW039150",
+    "year": "2026"
+  },
+  {
     "adjustments": null,
     "availability_date": "12/17/26",
     "base_price": 37695,
@@ -8123,7 +7839,7 @@
   },
   {
     "adjustments": 200,
-    "availability_date": "12/31/26",
+    "availability_date": "12/30/26",
     "base_price": 36295,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -8181,7 +7897,7 @@
         "price": 400
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -8204,7 +7920,7 @@
     "dealer_accessories": null,
     "dealer_accessories_price": null,
     "dealer_name": "Swickard Toyota",
-    "dealer_url": "https://www.swickardtoyota.com/searchnew.aspx?yearrange=2026-2026&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=3",
+    "dealer_url": "https://www.swickardtoyota.com/searchnew.aspx?yearrange=2026-2026&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=2",
     "detail_url": "https://www.swickardtoyota.com/new-Edmonds-2026-Toyota-RAV4+XLE+Premium-+-4T36CRAV0TU028820",
     "drivetrain": null,
     "exterior_color": "Midnight Black Metallic",
@@ -8353,7 +8069,7 @@
         "price": 320
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -8376,28 +8092,6 @@
     "trim": "SE",
     "vin": "4T36CRAV1TU025618",
     "year": 2026
-  },
-  {
-    "adjustments": null,
-    "availability_date": null,
-    "base_price": 40573,
-    "dealer_accessories_price": null,
-    "dealer_name": "Marysville Toyota",
-    "dealer_url": "https://www.marysvilletoyota.com/new-vehicles/rav4/?_dFR%5Bmake%5D%5B0%5D=Toyota&_dFR%5Bmodel_slug%5D%5B0%5D=RAV4&_dFR%5Bmodel_slug%5D%5B1%5D=RAV4%2520Hybrid&_dFR%5Btype%5D%5B0%5D=New&_dFR%5Byear%5D%5B0%5D=2026",
-    "detail_url": "https://www.marysvilletoyota.com/inventory/new-2026-toyota-rav4-xle-premium-awd-hybrid-awd-4t36crav1tu026011/",
-    "drivetrain": "AWD",
-    "exterior_color": "Blueprint",
-    "interior_color": "Black SofTex trim",
-    "model_code": "4444",
-    "msrp": 40573,
-    "packages": null,
-    "status": "In Stock",
-    "stock_number": "T1393",
-    "total_packages_price": null,
-    "total_price": 40573,
-    "trim": "XLE Premium",
-    "vin": "4T36CRAV1TU026011",
-    "year": "2026"
   },
   {
     "adjustments": null,
@@ -8477,7 +8171,7 @@
         "price": 400
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -8499,7 +8193,7 @@
   },
   {
     "adjustments": 200,
-    "availability_date": null,
+    "availability_date": "12/31/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -8521,7 +8215,7 @@
         "price": 400
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -8595,7 +8289,7 @@
         "price": 320
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -8609,6 +8303,50 @@
     "total_price": 39979,
     "trim": "SE",
     "vin": "4T36CRAV4TU032949",
+    "year": "2026"
+  },
+  {
+    "adjustments": null,
+    "availability_date": "12/21/26-01/01/27",
+    "base_price": 38409,
+    "dealer_accessories_price": null,
+    "dealer_name": "Marysville Toyota",
+    "dealer_url": "https://www.marysvilletoyota.com/new-vehicles/rav4/?_dFR%5Bmake%5D%5B0%5D=Toyota&_dFR%5Bmodel_slug%5D%5B0%5D=RAV4&_dFR%5Bmodel_slug%5D%5B1%5D=RAV4%2520Hybrid&_dFR%5Btype%5D%5B0%5D=New&_dFR%5Byear%5D%5B0%5D=2026",
+    "detail_url": "https://www.marysvilletoyota.com/inventory/new-2026-toyota-rav4-se-awd-hybrid-awd-4t36crav4tu033003/",
+    "drivetrain": "AWD",
+    "exterior_color": "Midnight Black Metallic",
+    "interior_color": "Black/Blue fabric",
+    "model_code": "4524",
+    "msrp": 38409,
+    "packages": null,
+    "status": "In Transit",
+    "stock_number": "T1450",
+    "total_packages_price": null,
+    "total_price": 38409,
+    "trim": "SE",
+    "vin": "4T36CRAV4TU033003",
+    "year": "2026"
+  },
+  {
+    "adjustments": null,
+    "availability_date": "12/21/26-01/01/27",
+    "base_price": 38409,
+    "dealer_accessories_price": null,
+    "dealer_name": "Marysville Toyota",
+    "dealer_url": "https://www.marysvilletoyota.com/new-vehicles/rav4/?_dFR%5Bmake%5D%5B0%5D=Toyota&_dFR%5Bmodel_slug%5D%5B0%5D=RAV4&_dFR%5Bmodel_slug%5D%5B1%5D=RAV4%2520Hybrid&_dFR%5Btype%5D%5B0%5D=New&_dFR%5Byear%5D%5B0%5D=2026",
+    "detail_url": "https://www.marysvilletoyota.com/inventory/new-2026-toyota-rav4-se-awd-hybrid-awd-4t36crav4tu033003/",
+    "drivetrain": "AWD",
+    "exterior_color": "Midnight Black Metallic",
+    "interior_color": "Black/Blue fabric",
+    "model_code": "4524",
+    "msrp": 38409,
+    "packages": null,
+    "status": "In Transit",
+    "stock_number": "T1450",
+    "total_packages_price": null,
+    "total_price": 38409,
+    "trim": "SE",
+    "vin": "4T36CRAV4TU033003",
     "year": "2026"
   },
   {
@@ -8681,7 +8419,7 @@
   },
   {
     "adjustments": 200,
-    "availability_date": "01/01/27",
+    "availability_date": "12/31/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -8711,7 +8449,7 @@
         "price": 320
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -8740,62 +8478,8 @@
     "year": "2026"
   },
   {
-    "adjustments": 200,
-    "availability_date": null,
-    "base_price": 39095,
-    "dealer_accessories": null,
-    "dealer_accessories_price": null,
-    "dealer_name": "Swickard Toyota",
-    "dealer_url": "https://www.swickardtoyota.com/searchnew.aspx?yearrange=2026-2026&ModelAndTrim=RAV4&st=Price+asc&pn=12",
-    "detail_url": "https://www.swickardtoyota.com/new-Edmonds-2026-Toyota-RAV4+XLE+Premium-+-4T36CRAV6TU025601",
-    "drivetrain": "AWD",
-    "exterior_color": "Blueprint",
-    "interior_color": "Black Softex Trim",
-    "model_code": "4444",
-    "msrp": 39669,
-    "packages": [
-      {
-        "name": "All Weather Floor Liners",
-        "price": 199
-      },
-      {
-        "name": "Weather Package",
-        "price": 375
-      }
-    ],
-    "status": "In Stock",
-    "stock_number": "U025601D",
-    "total_packages_price": 574,
-    "total_price": 39869,
-    "trim": "XLE Premium",
-    "vin": "4T36CRAV6TU025601",
-    "year": "2026"
-  },
-  {
-    "adjustments": -604,
-    "availability_date": null,
-    "base_price": 40244,
-    "dealer_accessories_price": null,
-    "dealer_name": "Marysville Toyota",
-    "dealer_url": "https://www.marysvilletoyota.com/new-vehicles/rav4/?_dFR%5Bmake%5D%5B0%5D=Toyota&_dFR%5Bmodel_slug%5D%5B0%5D=RAV4&_dFR%5Bmodel_slug%5D%5B1%5D=RAV4%2520Hybrid&_dFR%5Btype%5D%5B0%5D=New&_dFR%5Byear%5D%5B0%5D=2026",
-    "detail_url": "https://www.marysvilletoyota.com/inventory/new-2026-toyota-rav4-se-awd-4d-sport-utility-4t36crav7tu025641/",
-    "drivetrain": "AWD",
-    "exterior_color": "Ice Cap",
-    "interior_color": "Black",
-    "model_code": "4524",
-    "msrp": 40244,
-    "packages": null,
-    "status": "In Stock",
-    "stock_number": "T1394",
-    "total_packages_price": null,
-    "total_price": 39640,
-    "trim": "SE",
-    "vin": "4T36CRAV7TU025641",
-    "year": "2026"
-  },
-  {
     "adjustments": null,
-    "availability_date": null,
+    "availability_date": "12/31/26",
     "base_price": 39095,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -8835,7 +8519,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": null,
+    "availability_date": "12/31/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -8857,7 +8541,7 @@
         "price": 400
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -8931,7 +8615,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/11/26",
+    "availability_date": "12/10/26",
     "base_price": 39095,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -8993,7 +8677,7 @@
         "price": 320
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -9041,7 +8725,7 @@
         "price": 400
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -9183,7 +8867,7 @@
   },
   {
     "adjustments": 200,
-    "availability_date": "01/01/27",
+    "availability_date": "12/30/26",
     "base_price": 39095,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -9347,7 +9031,7 @@
   },
   {
     "adjustments": 200,
-    "availability_date": "01/03/27",
+    "availability_date": "12/31/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -9373,7 +9057,7 @@
         "price": 320
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -9395,7 +9079,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/20/26 - 12/29/26",
+    "availability_date": "12/21/26 - 12/30/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -9425,7 +9109,7 @@
         "price": 320
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -9452,28 +9136,6 @@
     "trim": "SE",
     "vin": "4T36CRAVXTU032146",
     "year": 2026
-  },
-  {
-    "adjustments": null,
-    "availability_date": null,
-    "base_price": 39819,
-    "dealer_accessories_price": null,
-    "dealer_name": "Marysville Toyota",
-    "dealer_url": "https://www.marysvilletoyota.com/new-vehicles/rav4/?_dFR%5Bmake%5D%5B0%5D=Toyota&_dFR%5Bmodel_slug%5D%5B0%5D=RAV4&_dFR%5Bmodel_slug%5D%5B1%5D=RAV4%2520Hybrid&_dFR%5Btype%5D%5B0%5D=New&_dFR%5Byear%5D%5B0%5D=2026",
-    "detail_url": "https://www.marysvilletoyota.com/inventory/new-2026-toyota-rav4-se-awd-hybrid-awd-jtm6crav0td362746/",
-    "drivetrain": "AWD",
-    "exterior_color": "Blueprint",
-    "interior_color": "Black/Blue fabric",
-    "model_code": "4524",
-    "msrp": 39819,
-    "packages": null,
-    "status": "In Stock",
-    "stock_number": "T1435",
-    "total_packages_price": null,
-    "total_price": 39819,
-    "trim": "SE",
-    "vin": "JTM6CRAV0TD362746",
-    "year": "2026"
   },
   {
     "adjustments": -771,
@@ -9572,7 +9234,7 @@
     "dealer_accessories": null,
     "dealer_accessories_price": null,
     "dealer_name": "Swickard Toyota",
-    "dealer_url": "https://www.swickardtoyota.com/searchnew.aspx?yearrange=2026-2026&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=2",
+    "dealer_url": "https://www.swickardtoyota.com/searchnew.aspx?yearrange=2026-2026&ModelAndTrim=RAV4&st=Price+asc&pn=12",
     "detail_url": "https://www.swickardtoyota.com/new-Edmonds-2026-Toyota-RAV4+XSE-+-JTM6CRAV2TD361274",
     "drivetrain": "AWD",
     "exterior_color": "Midnight Black Metallic",
@@ -9735,7 +9397,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/13/26",
+    "availability_date": "12/10/26",
     "base_price": 44895,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -9811,7 +9473,7 @@
         "price": 199
       },
       {
-        "name": "JBL\u00ae Premium Audio Package",
+        "name": "JBL\u00ae Premium Audio",
         "price": 620
       },
       {
@@ -9841,6 +9503,28 @@
     "total_price": 45474,
     "trim": "XSE",
     "vin": "JTM6CRAV6TD361049",
+    "year": "2026"
+  },
+  {
+    "adjustments": null,
+    "availability_date": null,
+    "base_price": 38409,
+    "dealer_accessories_price": null,
+    "dealer_name": "Marysville Toyota",
+    "dealer_url": "https://www.marysvilletoyota.com/new-vehicles/rav4/?_dFR%5Bmake%5D%5B0%5D=Toyota&_dFR%5Bmodel_slug%5D%5B0%5D=RAV4&_dFR%5Bmodel_slug%5D%5B1%5D=RAV4%2520Hybrid&_dFR%5Btype%5D%5B0%5D=New&_dFR%5Byear%5D%5B0%5D=2026",
+    "detail_url": "https://www.marysvilletoyota.com/inventory/new-2026-toyota-rav4-se-awd-hybrid-awd-jtm6crav6tj016248/",
+    "drivetrain": "AWD",
+    "exterior_color": "Ice Cap",
+    "interior_color": "Black/Blue fabric",
+    "model_code": "4524",
+    "msrp": 38409,
+    "packages": null,
+    "status": "In Stock",
+    "stock_number": "T1433",
+    "total_packages_price": null,
+    "total_price": 38409,
+    "trim": "SE",
+    "vin": "JTM6CRAV6TJ016248",
     "year": "2026"
   },
   {
@@ -9980,28 +9664,6 @@
   },
   {
     "adjustments": null,
-    "availability_date": null,
-    "base_price": 45934,
-    "dealer_accessories_price": null,
-    "dealer_name": "Marysville Toyota",
-    "dealer_url": "https://www.marysvilletoyota.com/new-vehicles/rav4/?_dFR%5Bmake%5D%5B0%5D=Toyota&_dFR%5Bmodel_slug%5D%5B0%5D=RAV4&_dFR%5Bmodel_slug%5D%5B1%5D=RAV4%2520Hybrid&_dFR%5Btype%5D%5B0%5D=New&_dFR%5Byear%5D%5B0%5D=2026",
-    "detail_url": "https://www.marysvilletoyota.com/inventory/new-2026-toyota-rav4-xse-awd-4d-sport-utility-jtm6crav7td361383/",
-    "drivetrain": "AWD",
-    "exterior_color": "Midnight Black Metallic",
-    "interior_color": "Black",
-    "model_code": "4530",
-    "msrp": 45934,
-    "packages": null,
-    "status": "In Stock",
-    "stock_number": "T1417",
-    "total_packages_price": null,
-    "total_price": 45934,
-    "trim": "XSE",
-    "vin": "JTM6CRAV7TD361383",
-    "year": "2026"
-  },
-  {
-    "adjustments": null,
     "availability_date": "12/06/26 - 12/10/26",
     "base_price": 37695,
     "dealer_accessories": null,
@@ -10020,7 +9682,7 @@
         "price": 400
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -10108,7 +9770,7 @@
     "msrp": 45645,
     "packages": [
       {
-        "name": "JBL\u00ae Premium Audio Package",
+        "name": "JBL\u00ae Premium Audio",
         "price": 620
       },
       {
@@ -10198,13 +9860,69 @@
     "year": "2026"
   },
   {
+    "adjustments": -1045,
+    "availability_date": "12/09/26",
+    "base_price": 37695,
+    "dealer_accessories": null,
+    "dealer_accessories_price": null,
+    "dealer_name": "Burien Toyota",
+    "dealer_url": "https://www.burientoyota.com/new-vehicles/?model=RAV4&yr=2026",
+    "detail_url": "https://www.burientoyota.com/vehicle/New/2026/Toyota/RAV4/JTM6CRAV9TD019725/",
+    "drivetrain": "AWD",
+    "exterior_color": "Midnight Black Metallic",
+    "interior_color": "Black/Blue fabric",
+    "model_code": "4524",
+    "msrp": 40614,
+    "packages": [
+      {
+        "name": "All-Weather Liner Package",
+        "price": 339
+      },
+      {
+        "name": "Body Side Moldings",
+        "price": 260
+      },
+      {
+        "name": "Convenience Package",
+        "price": 400
+      },
+      {
+        "name": "Door Edge Guards",
+        "price": 165
+      },
+      {
+        "name": "Moonroof",
+        "price": 850
+      },
+      {
+        "name": "Rear Cargo Lamps",
+        "price": 425
+      },
+      {
+        "name": "Toyota Multimedia Screen Protector",
+        "price": 105
+      },
+      {
+        "name": "Weather Package",
+        "price": 375
+      }
+    ],
+    "status": "Sale Pending - In Transit",
+    "stock_number": "51791",
+    "total_packages_price": 2919,
+    "total_price": 39569,
+    "trim": "SE",
+    "vin": "JTM6CRAV9TD019725",
+    "year": "2026"
+  },
+  {
     "adjustments": 200,
     "availability_date": "12/13/26",
     "base_price": 37695,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
     "dealer_name": "Swickard Toyota",
-    "dealer_url": "https://www.swickardtoyota.com/searchnew.aspx?yearrange=2026-2026&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=3",
+    "dealer_url": "https://www.swickardtoyota.com/searchnew.aspx?yearrange=2026-2026&ModelAndTrim=RAV4&st=Price+asc&pn=12&pt=2",
     "detail_url": "https://www.swickardtoyota.com/new-Edmonds-2026-Toyota-RAV4+SE-+-JTM6CRAV9TD355780",
     "drivetrain": null,
     "exterior_color": "Midnight Black Metallic",
@@ -10273,7 +9991,7 @@
         "price": 339
       },
       {
-        "name": "JBL\u00ae Premium Audio Package",
+        "name": "JBL\u00ae Premium Audio",
         "price": 620
       },
       {
@@ -10321,7 +10039,7 @@
         "price": 400
       },
       {
-        "name": "Moonroof Package",
+        "name": "Moonroof",
         "price": 850
       },
       {
@@ -10343,7 +10061,7 @@
   },
   {
     "adjustments": null,
-    "availability_date": "12/03/26 - 12/07/26",
+    "availability_date": "12/04/26 - 12/07/26",
     "base_price": 36295,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
@@ -10387,7 +10105,7 @@
   },
   {
     "adjustments": 200,
-    "availability_date": "12/14/26",
+    "availability_date": "12/11/26",
     "base_price": 36295,
     "dealer_accessories": null,
     "dealer_accessories_price": null,
